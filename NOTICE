@@ -54,3 +54,12 @@ distributed under the EUPL. Without them the profile's CONS_* rows use their
 standard values. A municipality that wants consumption-based data exports its
 own from https://konsumtionskompassen.se/ and cites it as "Stockholm
 Environment Institute (SEI), Konsumtionskompassen, 2025".
+
+Changes by ClimateView
+----------------------
+This is ClimateView's fork of CAIA (https://github.com/ClimateView/caia). It
+is modified: from 2026-12-18 it adds a TypeScript port of CAIA under ts/,
+with package.json, bun.lock and tsconfig.json at the top and the workflow
+.github/workflows/ts.yml. The Python under next/ is Karlstads kommun's,
+unchanged, and is what the port is tested against. The changes are licensed
+under the EUPL-1.2, like the rest of the work.
