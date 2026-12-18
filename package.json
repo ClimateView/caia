@@ -1,0 +1,21 @@
+{
+	"name": "@climateview/caia",
+	"version": "0.0.0",
+	"private": true,
+	"description": "TypeScript port of CAIA (Climate Action Impact Analysis) by Karlstads kommun",
+	"license": "EUPL-1.2",
+	"type": "module",
+	"exports": {
+		"./*": "./ts/src/*.ts"
+	},
+	"files": ["ts/src", "LICENSE", "LICENSE.sv.txt", "NOTICE"],
+	"scripts": {
+		"test": "bun test ts",
+		"typecheck": "tsc -p tsconfig.json",
+		"parity:record": "cd next && PYTHONPATH=../ts/parity .venv/bin/python -m pytest -q -p record_calls"
+	},
+	"devDependencies": {
+		"@types/bun": "^1.4.5",
+		"typescript": "^7.0.2"
+	}
+}
