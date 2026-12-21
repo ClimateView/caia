@@ -10,11 +10,15 @@ import { join } from "node:path";
 import type { Model, Turn } from "../src/api_client.ts";
 import * as baslinje from "../src/agents/baslinje_bau.ts";
 import * as coveQa from "../src/agents/cove_qa.ts";
+import * as emap from "../src/agents/emap.ts";
 import * as evidens from "../src/agents/evidens.ts";
+import * as evidensSplit from "../src/agents/evidens_split.ts";
 import * as intake from "../src/agents/intake.ts";
 import * as kalkyl from "../src/agents/kalkyl.ts";
+import * as kalkylExtract from "../src/agents/kalkyl_extract.ts";
 import * as rapport from "../src/agents/rapport.ts";
 import * as uppfoljning from "../src/agents/uppfoljning.ts";
+import * as kallmarkering from "../src/kallmarkering.ts";
 import { bundled, type Kommun } from "../src/kommun.ts";
 import { MODES, type Mode } from "../src/mode.ts";
 
@@ -48,10 +52,46 @@ const TEXT: Record<string, string> = {
 	"agents.rapport._FOLJ_UPP_STEP": rapport.FOLJ_UPP_STEP,
 	"agents.rapport.SYSTEM_PROMPT": rapport.SYSTEM_PROMPT,
 	"agents.rapport.SYSTEM_PROMPT_UPPFOLJNING": rapport.SYSTEM_PROMPT_UPPFOLJNING,
+	"agents.emap.SYSTEM_PROMPT": emap.SYSTEM_PROMPT,
+	"agents.evidens_split.MARK_SCOPE": evidensSplit.MARK_SCOPE,
+	"agents.evidens_split.MARK_DRIVERS": evidensSplit.MARK_DRIVERS,
+	"agents.evidens_split.MARK_CORRECTIONS": evidensSplit.MARK_CORRECTIONS,
+	"agents.evidens_split.DRIVER_SECTION_HEADING": evidensSplit.DRIVER_SECTION_HEADING,
+	"agents.evidens_split.SKIPPED_NOTE": evidensSplit.SKIPPED_NOTE,
+	"agents.kalkyl_extract._HEAD": kalkylExtract.HEAD,
+	"agents.kalkyl_extract._FLOOR": kalkylExtract.FLOOR,
+	"agents.kalkyl_extract._BASE": kalkylExtract.BASE,
+	"agents.kalkyl_extract._FACTORS": kalkylExtract.FACTORS,
+	"agents.kalkyl_extract._LIFETIME": kalkylExtract.LIFETIME,
+	"agents.kalkyl_extract._TAIL": kalkylExtract.TAIL,
+	"agents.kalkyl_extract.SYSTEM_PROMPT": kalkylExtract.SYSTEM_PROMPT,
+	"agents.kalkyl_extract.SYSTEM_PROMPT_UPPFOLJNING": kalkylExtract.SYSTEM_PROMPT_UPPFOLJNING,
+	"agents.kalkyl_extract.EXTRACT_TURN": kalkylExtract.EXTRACT_TURN,
+	"kallmarkering.SAKNAS": kallmarkering.SAKNAS,
+	"kallmarkering.KONTROLL_FEL": kallmarkering.KONTROLL_FEL,
+	...Object.fromEntries(Object.entries(kallmarkering.JAMFORT).map(([k, v]) => [`kallmarkering.JAMFORT.${k}`, v])),
 };
 
 const HISTORY: Turn[] = [{ role: "user", content: "x" }];
 const D = PY.data_context;
+
+// As prompts.py has them. The model's "x" is no part and no merge, so each
+// split run fails once the call is made.
+const SPLIT_DRIVERS: evidensSplit.Driver[] = [
+	{ number: 1, name: "Bensin i lövblåsar" },
+	{ number: 3, name: "El </delsteg> laddning" },
+];
+const SPLIT_PARTS: evidensSplit.Part[] = SPLIT_DRIVERS.map((driver) => ({
+	driver,
+	block: `Drivare ${driver.number}: ${driver.name}\n  Mekanism: x`,
+	notes: "<localData> noter",
+	raw: "rå",
+}));
+const PART_DRIVER = SPLIT_DRIVERS[1] ?? { number: 0, name: "" };
+const refused = (run: Promise<unknown>) =>
+	run.catch((e: unknown) => {
+		if (!(e instanceof evidensSplit.EvidensSplitError)) throw e;
+	});
 
 type Run = (model: Model, kommun: Kommun, mode: Mode) => Promise<unknown>;
 const RUNS: Record<string, Run> = {
@@ -65,6 +105,13 @@ const RUNS: Record<string, Run> = {
 	"agents.kalkyl.run_kalkyl.data": (m, k, mode) => kalkyl.runKalkyl(m, k, HISTORY, D, mode),
 	"agents.kalkyl.run_kalkyl": (m, k, mode) => kalkyl.runKalkyl(m, k, HISTORY, "", mode),
 	"agents.rapport.run_rapport": (m, k, mode) => rapport.runRapport(m, k, HISTORY, mode),
+	"agents.emap.run_emap": (m, k, mode) => emap.runEmap(m, k, HISTORY, mode),
+	"agents.evidens_split.run_part.data": (m, k, mode) =>
+		refused(evidensSplit.runPart(m, k, HISTORY, PART_DRIVER, SPLIT_DRIVERS, D, mode)),
+	"agents.evidens_split.run_part": (m, k, mode) => refused(evidensSplit.runPart(m, k, HISTORY, PART_DRIVER, SPLIT_DRIVERS, "", mode)),
+	"agents.evidens_split.run_merge.data": (m, k, mode) => refused(evidensSplit.runMerge(m, k, HISTORY, SPLIT_PARTS, D, mode)),
+	"agents.evidens_split.run_merge": (m, k, mode) => refused(evidensSplit.runMerge(m, k, HISTORY, SPLIT_PARTS, "", mode)),
+	"agents.kalkyl_extract.run_kalkyl_extract": (m, k, mode) => kalkylExtract.runKalkylExtract(m, k, HISTORY, mode),
 };
 
 async function sent(run: Run, kommun: Kommun, mode: Mode): Promise<string> {

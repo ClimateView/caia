@@ -26,24 +26,37 @@ answer.
 
 ```sh
 bun install
-bun run parity:record   # needs next/.venv (next/INSTALL.md)
+bun run parity:record     # needs next/.venv (next/INSTALL.md)
+bun run parity:prompts
+bun run parity:pipeline
 bun test ts
 bun run typecheck
 ```
 
-A function joins `TARGETS` in `record_calls.py` once its TypeScript copy
-exists. If a test patches something a function calls, so that the same input
+A function joins `parity/targets/<module>.json` once its TypeScript copy
+exists. One that reads the municipality profile is listed under `with_kommun`:
+the port takes the profile as its first argument, and the recorder passes the
+bundled profile the Python had active. If a test patches something a function calls, so that the same input
 gets two different answers, neither answer is kept, and neither is an error the
 test raised itself. CI records the cases again and fails if they differ from
 the committed ones (`.github/workflows/ts.yml`).
 
-`src/py.ts` holds the places where Python and JavaScript disagree:
-- what `\s` and `\d` match;
-- `str.strip()` and `str.split()`;
-- `float()` on digits in other scripts;
-- `repr()`.
+Two more checks hold what the cases cannot:
+- `parity/prompts.py` writes every prompt the Python holds or builds, for both
+  bundled profiles and both modes; `test/prompts.test.ts` requires the port's
+  to be the same, byte for byte.
+- `parity/pipeline.py` drives one whole analysis through the Python's web
+  endpoints the way the page does, with the model answering from the recorded
+  fixtures: an intake question answered, a comment at two gates, every gate
+  approved. `test/pipeline.test.ts` runs the same analysis through `job.ts` and
+  requires the same model calls in the same order, the same history, the same
+  calculation and the same report.
 
-A regex or string method copied across goes through it.
+`src/py.ts` holds the places where Python and JavaScript disagree: what `\s`,
+`\d`, `\w`, `^` and `$` match, possessive runs, `str.strip()`, `split()`,
+`splitlines()` and `casefold()`, `float()` and `int()`, `repr()` and `str()` of
+a float, f-string number formats, `round()`, `sum()` and `**`. A regex, string
+method or number copied across goes through it.
 
 ## Names
 
@@ -57,10 +70,26 @@ The port reads no files and calls no model by itself. A step is handed what it
 needs: the municipality's profile as data, and a function that asks the model.
 Whoever runs the port decides where a model call goes and what it costs.
 
-## Ported so far
+The bundled profiles under `next/src/caia/kommuner/` travel inside the port as
+data: `bun run kommuner:bundle` writes `src/kommuner/bundled.ts`, and CI fails
+when it is out of date.
 
-| Python (`next/src/caia/`) | TypeScript (`ts/src/`) |
-| --- | --- |
-| `mode.py` | `mode.ts` |
-| `pipeline.py` | `pipeline.ts` |
-| `calc/units.py` | `calc/units.ts` |
+## Running an analysis
+
+`src/job.ts` is the whole of what a host needs. `startAnalysis` makes a state,
+`runStep(state, { model })` runs the next step and answers the state after it,
+`reply` answers an intake question or comments at a gate, `approve` passes a
+gate, and `report` gives the finished report. A state is plain JSON the host
+stores; `parseState` reads it back. `model` gets one `ModelCall` (the step, the
+model and effort the method sets for it, the system prompt, the turns and the
+token ceiling) and answers the text and why the model stopped. `src/steps.ts`
+is what each of the Python's step routes does around its agent.
+
+## Ported
+
+Everything an analysis runs, from `next/src/caia/`: `mode`, `pipeline`,
+`kommun`, the method's half of `api_client`, `logsafe`, `data/parameters`,
+`profiles`, `evidence`, `feedback`, `calc/units`, `calc/schema`,
+`calc/engine`, `appendix`, `kallmarkering`, `godkant` and every agent under
+`agents/`. Not ported: the Flask app and its page (`web/`), `calc/portfolj`
+(the portfolio view) and `tools/`.

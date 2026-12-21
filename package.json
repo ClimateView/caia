@@ -14,6 +14,7 @@
 		"typecheck": "tsc -p tsconfig.json",
 		"kommuner:bundle": "bun ts/scripts/bundle-kommuner.ts",
 		"parity:record": "cd next && PYTHONPATH=../ts/parity .venv/bin/python -m pytest -q -p record_calls",
+		"parity:pipeline": "cd next && PYTHONPATH=src:tests .venv/bin/python ../ts/parity/pipeline.py",
 		"parity:prompts": "cd next && PYTHONPATH=src CAIA_KOMMUN=karlstad .venv/bin/python ../ts/parity/prompts.py"
 	},
 	"devDependencies": {

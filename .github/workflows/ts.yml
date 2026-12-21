@@ -37,4 +37,6 @@ jobs:
           node-version: '22'
       - run: pip install -r requirements-dev.txt
       - run: PYTHONPATH=../ts/parity python -m pytest -q -p record_calls
-      - run: git status --porcelain -- ../ts/parity/cases && test -z "$(git status --porcelain -- ../ts/parity/cases)"
+      - run: PYTHONPATH=src CAIA_KOMMUN=karlstad python ../ts/parity/prompts.py
+      - run: PYTHONPATH=src:tests python ../ts/parity/pipeline.py
+      - run: git status --porcelain -- ../ts/parity && test -z "$(git status --porcelain -- ../ts/parity)"

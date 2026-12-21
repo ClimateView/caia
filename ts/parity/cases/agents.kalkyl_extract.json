@@ -1,0 +1,405 @@
+{
+ "_clean": [
+  {
+   "args": [
+    "{\"drivers\":[{\"name\":\"d\"}]}"
+   ],
+   "result": "{\"drivers\":[{\"name\":\"d\"}]}"
+  },
+  {
+   "args": [
+    "{\"drivers\":[{\"name\":\"d\"},], // klar\n}"
+   ],
+   "result": "{\"drivers\":[{\"name\":\"d\"}] \n}"
+  },
+  {
+   "args": [
+    "{\"not\":\"this\"}"
+   ],
+   "result": "{\"not\":\"this\"}"
+  },
+  {
+   "args": [
+    "{\"drivers\":[{\"name\":\"x\"}]}"
+   ],
+   "result": "{\"drivers\":[{\"name\":\"x\"}]}"
+  },
+  {
+   "args": [
+    "{\"drivers\":[{\"name\":\"a /* b */ c\",\"source\":\"https://www.smhi.se/data\",},], // klar\n/* block */ \"target_year\": 2030,}"
+   ],
+   "result": "{\"drivers\":[{\"name\":\"a /* b */ c\",\"source\":\"https://www.smhi.se/data\"}], \n \"target_year\": 2030}"
+  },
+  {
+   "args": [
+    "{\"drivers\":[{\"name\":\"x \\\" // y\"},]}"
+   ],
+   "result": "{\"drivers\":[{\"name\":\"x \\\" // y\"}]}"
+  },
+  {
+   "args": [
+    "{\"u\":\"http://x\", \"a\":1, }"
+   ],
+   "result": "{\"u\":\"http://x\", \"a\":1 }"
+  },
+  {
+   "args": [
+    "{\"drivers\": []}"
+   ],
+   "result": "{\"drivers\": []}"
+  },
+  {
+   "args": [
+    "{\"drivers\": [{\"name\": \"Tj\\u00e4nstebilar\", \"baseline_year\": 2023, \"a0\": 3000000.0, \"a0_unit\": \"km/\\u00e5r\", \"ef0\": 0.15, \"ef0_unit\": \"kg CO2e/km\", \"g_a\": {\"min\": -0.02, \"med\": -0.05, \"max\": -0.08}, \"g_ef\": 0.0, \"delta_a\": 0.0, \"delta_ef\": {\"min\": -0.15, \"med\": -0.38, \"max\": -0.85}, \"terr\": 1.0, \"cons\": 1.0, \"overlap\": 1.0, \"ramp\": {\"start_year\": 2026, \"full_effect_year\": 2030}, \"kallor\": {\"a0\": {\"ursprung\": \"antagande\", \"not\": \"200 bilar \\u00d7 15 000 km\"}, \"ef0\": {\"ursprung\": \"parameterbibliotek\", \"parametrar\": [\"EF_passenger_car_avg\"]}, \"g_a\": {\"ursprung\": \"extern\", \"kalla\": \"Trafikverket 2024\"}, \"g_ef\": {\"ursprung\": \"antagande\", \"not\": \"ingen trend\"}, \"delta_a\": {\"ursprung\": \"antagande\", \"not\": \"effekten ligger i delta_ef\"}, \"delta_ef\": {\"ursprung\": \"antagande\", \"not\": \"adoption \\u00d7 EF-skillnad\"}}}]}"
+   ],
+   "result": "{\"drivers\": [{\"name\": \"Tj\\u00e4nstebilar\", \"baseline_year\": 2023, \"a0\": 3000000.0, \"a0_unit\": \"km/\\u00e5r\", \"ef0\": 0.15, \"ef0_unit\": \"kg CO2e/km\", \"g_a\": {\"min\": -0.02, \"med\": -0.05, \"max\": -0.08}, \"g_ef\": 0.0, \"delta_a\": 0.0, \"delta_ef\": {\"min\": -0.15, \"med\": -0.38, \"max\": -0.85}, \"terr\": 1.0, \"cons\": 1.0, \"overlap\": 1.0, \"ramp\": {\"start_year\": 2026, \"full_effect_year\": 2030}, \"kallor\": {\"a0\": {\"ursprung\": \"antagande\", \"not\": \"200 bilar \\u00d7 15 000 km\"}, \"ef0\": {\"ursprung\": \"parameterbibliotek\", \"parametrar\": [\"EF_passenger_car_avg\"]}, \"g_a\": {\"ursprung\": \"extern\", \"kalla\": \"Trafikverket 2024\"}, \"g_ef\": {\"ursprung\": \"antagande\", \"not\": \"ingen trend\"}, \"delta_a\": {\"ursprung\": \"antagande\", \"not\": \"effekten ligger i delta_ef\"}, \"delta_ef\": {\"ursprung\": \"antagande\", \"not\": \"adoption \\u00d7 EF-skillnad\"}}}]}"
+  },
+  {
+   "args": [
+    "{\"action_name\": \"L\\u00f6vbl\\u00e5sare\", \"target_year\": 2030, \"drivers\": [{\"name\": \"Bensin i l\\u00f6vbl\\u00e5sare\", \"baseline_year\": 2025, \"a0\": 1275, \"a0_unit\": \"l/\\u00e5r\", \"ef0\": 2.3, \"ef0_unit\": \"kg CO2e/l\", \"delta_a\": {\"min\": -0.5, \"med\": -0.8, \"max\": -1.0}, \"terr\": 1.0, \"cons\": 1.0, \"overlap\": 1.0, \"ramp\": {\"start_year\": 2025, \"full_effect_year\": 2026}}]}"
+   ],
+   "result": "{\"action_name\": \"L\\u00f6vbl\\u00e5sare\", \"target_year\": 2030, \"drivers\": [{\"name\": \"Bensin i l\\u00f6vbl\\u00e5sare\", \"baseline_year\": 2025, \"a0\": 1275, \"a0_unit\": \"l/\\u00e5r\", \"ef0\": 2.3, \"ef0_unit\": \"kg CO2e/l\", \"delta_a\": {\"min\": -0.5, \"med\": -0.8, \"max\": -1.0}, \"terr\": 1.0, \"cons\": 1.0, \"overlap\": 1.0, \"ramp\": {\"start_year\": 2025, \"full_effect_year\": 2026}}]}"
+  }
+ ],
+ "_parse_json": [
+  {
+   "args": [
+    "Här är modellen:\n```json\n{\"drivers\":[{\"name\":\"d\"}]}\n```\nKlart!"
+   ],
+   "result": {
+    "drivers": [
+     {
+      "name": "d"
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "{\"drivers\":[{\"name\":\"d\"},], // klar\n}"
+   ],
+   "result": {
+    "drivers": [
+     {
+      "name": "d"
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "Tanke: {\"not\":\"this\"} sedan {\"drivers\":[{\"name\":\"x\"}]}"
+   ],
+   "result": {
+    "drivers": [
+     {
+      "name": "x"
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "inget json här"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "{\"drivers\":[{\"name\":\"a /* b */ c\",\"source\":\"https://www.smhi.se/data\",},], // klar\n/* block */ \"target_year\": 2030,}"
+   ],
+   "result": {
+    "drivers": [
+     {
+      "name": "a /* b */ c",
+      "source": "https://www.smhi.se/data"
+     }
+    ],
+    "target_year": 2030
+   }
+  },
+  {
+   "args": [
+    "{\"drivers\":[{\"name\":\"x \\\" // y\"},]}"
+   ],
+   "result": {
+    "drivers": [
+     {
+      "name": "x \" // y"
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "Rättelse: förra svaret slutade med } av misstag.\n{\"drivers\":[{\"name\":\"d\"}]}"
+   ],
+   "result": {
+    "drivers": [
+     {
+      "name": "d"
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "Profilen kallas \"stegvis i texten.\n{\"drivers\":[{\"name\":\"d\"}]}"
+   ],
+   "result": {
+    "drivers": [
+     {
+      "name": "d"
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "{\"drivers\":[{\"name\":\"d\"}]}"
+   ],
+   "result": {
+    "drivers": [
+     {
+      "name": "d"
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "{\"drivers\": []}"
+   ],
+   "result": {
+    "drivers": []
+   }
+  },
+  {
+   "args": [
+    "{\"drivers\": [{\"name\": \"Tj\\u00e4nstebilar\", \"baseline_year\": 2023, \"a0\": 3000000.0, \"a0_unit\": \"km/\\u00e5r\", \"ef0\": 0.15, \"ef0_unit\": \"kg CO2e/km\", \"g_a\": {\"min\": -0.02, \"med\": -0.05, \"max\": -0.08}, \"g_ef\": 0.0, \"delta_a\": 0.0, \"delta_ef\": {\"min\": -0.15, \"med\": -0.38, \"max\": -0.85}, \"terr\": 1.0, \"cons\": 1.0, \"overlap\": 1.0, \"ramp\": {\"start_year\": 2026, \"full_effect_year\": 2030}, \"kallor\": {\"a0\": {\"ursprung\": \"antagande\", \"not\": \"200 bilar \\u00d7 15 000 km\"}, \"ef0\": {\"ursprung\": \"parameterbibliotek\", \"parametrar\": [\"EF_passenger_car_avg\"]}, \"g_a\": {\"ursprung\": \"extern\", \"kalla\": \"Trafikverket 2024\"}, \"g_ef\": {\"ursprung\": \"antagande\", \"not\": \"ingen trend\"}, \"delta_a\": {\"ursprung\": \"antagande\", \"not\": \"effekten ligger i delta_ef\"}, \"delta_ef\": {\"ursprung\": \"antagande\", \"not\": \"adoption \\u00d7 EF-skillnad\"}}}]}"
+   ],
+   "result": {
+    "drivers": [
+     {
+      "name": "Tjänstebilar",
+      "baseline_year": 2023,
+      "a0": 3000000.0,
+      "a0_unit": "km/år",
+      "ef0": 0.15,
+      "ef0_unit": "kg CO2e/km",
+      "g_a": {
+       "min": -0.02,
+       "med": -0.05,
+       "max": -0.08
+      },
+      "g_ef": 0.0,
+      "delta_a": 0.0,
+      "delta_ef": {
+       "min": -0.15,
+       "med": -0.38,
+       "max": -0.85
+      },
+      "terr": 1.0,
+      "cons": 1.0,
+      "overlap": 1.0,
+      "ramp": {
+       "start_year": 2026,
+       "full_effect_year": 2030
+      },
+      "kallor": {
+       "a0": {
+        "ursprung": "antagande",
+        "not": "200 bilar × 15 000 km"
+       },
+       "ef0": {
+        "ursprung": "parameterbibliotek",
+        "parametrar": [
+         "EF_passenger_car_avg"
+        ]
+       },
+       "g_a": {
+        "ursprung": "extern",
+        "kalla": "Trafikverket 2024"
+       },
+       "g_ef": {
+        "ursprung": "antagande",
+        "not": "ingen trend"
+       },
+       "delta_a": {
+        "ursprung": "antagande",
+        "not": "effekten ligger i delta_ef"
+       },
+       "delta_ef": {
+        "ursprung": "antagande",
+        "not": "adoption × EF-skillnad"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "{\"action_name\": \"L\\u00f6vbl\\u00e5sare\", \"target_year\": 2030, \"drivers\": [{\"name\": \"Bensin i l\\u00f6vbl\\u00e5sare\", \"baseline_year\": 2025, \"a0\": 1275, \"a0_unit\": \"l/\\u00e5r\", \"ef0\": 2.3, \"ef0_unit\": \"kg CO2e/l\", \"delta_a\": {\"min\": -0.5, \"med\": -0.8, \"max\": -1.0}, \"terr\": 1.0, \"cons\": 1.0, \"overlap\": 1.0, \"ramp\": {\"start_year\": 2025, \"full_effect_year\": 2026}}]}"
+   ],
+   "result": {
+    "action_name": "Lövblåsare",
+    "target_year": 2030,
+    "drivers": [
+     {
+      "name": "Bensin i lövblåsare",
+      "baseline_year": 2025,
+      "a0": 1275,
+      "a0_unit": "l/år",
+      "ef0": 2.3,
+      "ef0_unit": "kg CO2e/l",
+      "delta_a": {
+       "min": -0.5,
+       "med": -0.8,
+       "max": -1.0
+      },
+      "terr": 1.0,
+      "cons": 1.0,
+      "overlap": 1.0,
+      "ramp": {
+       "start_year": 2025,
+       "full_effect_year": 2026
+      }
+     }
+    ]
+   }
+  },
+  {
+   "args": [
+    "ingen modell här"
+   ],
+   "result": null
+  }
+ ],
+ "extraction_messages": [
+  {
+   "args": [
+    [
+     {
+      "role": "assistant",
+      "content": "Evidens ..."
+     },
+     {
+      "role": "user",
+      "content": "Fortsätt med kalkyl och tidsprofil."
+     }
+    ]
+   ],
+   "result": [
+    {
+     "role": "assistant",
+     "content": "Evidens ..."
+    },
+    {
+     "role": "user",
+     "content": "Fortsätt med kalkyl och tidsprofil.\n\nExtrahera nu den numeriska modellen. Själva svaret ska vara ENBART JSON-objektet enligt systemprompten, utan tabeller eller prosa. Följ enhetskontraktet noga: ef0 i kg CO2e per EN aktivitetsenhet. Kan en metodregel i analysen inte uttryckas i schemat, välj närmaste värde som går att uttrycka."
+    }
+   ]
+  },
+  {
+   "args": [
+    [
+     {
+      "role": "assistant",
+      "content": "Evidens ..."
+     }
+    ]
+   ],
+   "result": [
+    {
+     "role": "assistant",
+     "content": "Evidens ..."
+    },
+    {
+     "role": "user",
+     "content": "Extrahera nu den numeriska modellen. Själva svaret ska vara ENBART JSON-objektet enligt systemprompten, utan tabeller eller prosa. Följ enhetskontraktet noga: ef0 i kg CO2e per EN aktivitetsenhet. Kan en metodregel i analysen inte uttryckas i schemat, välj närmaste värde som går att uttrycka."
+    }
+   ]
+  },
+  {
+   "args": [
+    [
+     {
+      "role": "user",
+      "content": "x"
+     }
+    ]
+   ],
+   "result": [
+    {
+     "role": "user",
+     "content": "x\n\nExtrahera nu den numeriska modellen. Själva svaret ska vara ENBART JSON-objektet enligt systemprompten, utan tabeller eller prosa. Följ enhetskontraktet noga: ef0 i kg CO2e per EN aktivitetsenhet. Kan en metodregel i analysen inte uttryckas i schemat, välj närmaste värde som går att uttrycka."
+    }
+   ]
+  },
+  {
+   "args": [
+    [
+     {
+      "role": "user",
+      "content": "Åtgärd: 15 batterilövblåsare."
+     },
+     {
+      "role": "assistant",
+      "content": "EMAP-analys\n\nDrivare 1: Bensin i handburna lövblåsar\n  sektor: transport\nDrivare 2: El för laddning\n  sektor: energi\nDrivare 3: Batteritillverkning\n  sektor: konsumtion\n"
+     },
+     {
+      "role": "user",
+      "content": "EMAP-analysen är godkänd. Fortsätt med baslinje och BAU."
+     },
+     {
+      "role": "assistant",
+      "content": "Baslinje & BAU för åtgärd: Lövblåsare\n\n## Nulägesbaslinje per drivare\n\n**Drivare 1: Bensin i 15 lövblåsar**\n  A0: 1 275 l/år\n**Drivare 2: Tillkommande el för laddning**\n  A0: 0 kWh/år\n\n## BAU-scenario per drivare\n\n**Drivare 1: Bensin i 15 lövblåsar**\n  BAU: byte 2028\n**Drivare 2: Tillkommande el för laddning**\n  BAU: följer drivare 1\n"
+     },
+     {
+      "role": "user",
+      "content": "Baslinjen är godkänd. Fortsätt med evidens och antaganden."
+     },
+     {
+      "role": "assistant",
+      "content": "Evidens & antaganden för åtgärd: Lövblåsare\n\n## Kort om detta steg\nKort text.\n\n## Underlag från tidigare steg\nTvå drivare.\n\n## Påverkade drivare och parametrar\nDrivare 1 (påverkas via ΔA)\nDrivare 2 (el) påverkas via ökad aktivitet.\n\n## Antaganden per drivare\n\nDrivare 1: Bensin i 15 lövblåsar\n  Mekanism: teknikbyte\n  Klimatfaktorer (Territoriell / Konsumtion / Överlapp):\n    Territoriell_faktor: 1.0\n    Konsumtion_faktor: 1.0\n    Overlap_faktor: 1.0\n    Motivering_faktorer: förbränning i kommunen\n  Parameter: ΔA\n    Antagande_min: -0,5\n    Antagande_med: -1,0\n    Antagande_max: -1,0\n    Enhet: andel\n    Tidsaspekt: per effektår\n    Källor: Åtgärdsprofilen\n    Kvalitet: låg\n    Lokaliserbarhet: lätt\n    Kommentar_antagande: schablon\n\nDrivare 2: Tillkommande el för laddning\n  Mekanism: teknikbyte\n  Klimatfaktorer (Territoriell / Konsumtion / Överlapp):\n    Territoriell_faktor: 1.0\n    Konsumtion_faktor: 1.0\n    Overlap_faktor: 1.0\n    Motivering_faktorer: förbränning i kommunen\n  Parameter: ΔA\n    Antagande_min: -0,5\n    Antagande_med: -1,0\n    Antagande_max: -1,0\n    Enhet: andel\n    Tidsaspekt: per effektår\n    Källor: Åtgärdsprofilen\n    Kvalitet: låg\n    Lokaliserbarhet: lätt\n    Kommentar_antagande: schablon\n\n## Nyckelantaganden – överblick\n- Tidigareläggning.\n\n## Övergripande antaganden och scenariologik\nUtöver BAU.\n\n## Dataluckor för detta steg\n- Drifttimmar.\n\n## Externa källor och studier\nInga specifika externa studier hittades, analysen baseras på generella parametrar.\n\n## Samstämmighetskontroll\n- Kontrollerade dubbelräkning mellan drivare 1 och 2. Inga motsägelser.\n"
+     },
+     {
+      "role": "user",
+      "content": "Fortsätt med kalkyl och tidsprofil."
+     }
+    ]
+   ],
+   "result": [
+    {
+     "role": "user",
+     "content": "Åtgärd: 15 batterilövblåsare."
+    },
+    {
+     "role": "assistant",
+     "content": "EMAP-analys\n\nDrivare 1: Bensin i handburna lövblåsar\n  sektor: transport\nDrivare 2: El för laddning\n  sektor: energi\nDrivare 3: Batteritillverkning\n  sektor: konsumtion\n"
+    },
+    {
+     "role": "user",
+     "content": "EMAP-analysen är godkänd. Fortsätt med baslinje och BAU."
+    },
+    {
+     "role": "assistant",
+     "content": "Baslinje & BAU för åtgärd: Lövblåsare\n\n## Nulägesbaslinje per drivare\n\n**Drivare 1: Bensin i 15 lövblåsar**\n  A0: 1 275 l/år\n**Drivare 2: Tillkommande el för laddning**\n  A0: 0 kWh/år\n\n## BAU-scenario per drivare\n\n**Drivare 1: Bensin i 15 lövblåsar**\n  BAU: byte 2028\n**Drivare 2: Tillkommande el för laddning**\n  BAU: följer drivare 1\n"
+    },
+    {
+     "role": "user",
+     "content": "Baslinjen är godkänd. Fortsätt med evidens och antaganden."
+    },
+    {
+     "role": "assistant",
+     "content": "Evidens & antaganden för åtgärd: Lövblåsare\n\n## Kort om detta steg\nKort text.\n\n## Underlag från tidigare steg\nTvå drivare.\n\n## Påverkade drivare och parametrar\nDrivare 1 (påverkas via ΔA)\nDrivare 2 (el) påverkas via ökad aktivitet.\n\n## Antaganden per drivare\n\nDrivare 1: Bensin i 15 lövblåsar\n  Mekanism: teknikbyte\n  Klimatfaktorer (Territoriell / Konsumtion / Överlapp):\n    Territoriell_faktor: 1.0\n    Konsumtion_faktor: 1.0\n    Overlap_faktor: 1.0\n    Motivering_faktorer: förbränning i kommunen\n  Parameter: ΔA\n    Antagande_min: -0,5\n    Antagande_med: -1,0\n    Antagande_max: -1,0\n    Enhet: andel\n    Tidsaspekt: per effektår\n    Källor: Åtgärdsprofilen\n    Kvalitet: låg\n    Lokaliserbarhet: lätt\n    Kommentar_antagande: schablon\n\nDrivare 2: Tillkommande el för laddning\n  Mekanism: teknikbyte\n  Klimatfaktorer (Territoriell / Konsumtion / Överlapp):\n    Territoriell_faktor: 1.0\n    Konsumtion_faktor: 1.0\n    Overlap_faktor: 1.0\n    Motivering_faktorer: förbränning i kommunen\n  Parameter: ΔA\n    Antagande_min: -0,5\n    Antagande_med: -1,0\n    Antagande_max: -1,0\n    Enhet: andel\n    Tidsaspekt: per effektår\n    Källor: Åtgärdsprofilen\n    Kvalitet: låg\n    Lokaliserbarhet: lätt\n    Kommentar_antagande: schablon\n\n## Nyckelantaganden – överblick\n- Tidigareläggning.\n\n## Övergripande antaganden och scenariologik\nUtöver BAU.\n\n## Dataluckor för detta steg\n- Drifttimmar.\n\n## Externa källor och studier\nInga specifika externa studier hittades, analysen baseras på generella parametrar.\n\n## Samstämmighetskontroll\n- Kontrollerade dubbelräkning mellan drivare 1 och 2. Inga motsägelser.\n"
+    },
+    {
+     "role": "user",
+     "content": "Fortsätt med kalkyl och tidsprofil.\n\nExtrahera nu den numeriska modellen. Själva svaret ska vara ENBART JSON-objektet enligt systemprompten, utan tabeller eller prosa. Följ enhetskontraktet noga: ef0 i kg CO2e per EN aktivitetsenhet. Kan en metodregel i analysen inte uttryckas i schemat, välj närmaste värde som går att uttrycka."
+    }
+   ]
+  }
+ ]
+}

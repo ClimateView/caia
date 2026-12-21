@@ -386,3 +386,74 @@ export function finditer(re: RegExp, s: string): RegExpExecArray[] {
 	const all = new RegExp(re.source, re.flags.includes("g") ? re.flags : `${re.flags}g`);
 	return [...s.matchAll(all)];
 }
+
+/** str.lstrip() */
+export function lstrip(s: string): string {
+	return s.replace(LEADING, "");
+}
+
+/** Python's \w on str, every letter and number and the underscore. Used
+ * inside a character class; `\b` after a word is `(?![${WORD}])`. */
+export const WORD = "\\p{L}\\p{N}_";
+
+/** str.lstrip(chars) */
+export function lstripChars(s: string, chars: string): string {
+	const set = new Set(chars);
+	const cs = [...s];
+	let a = 0;
+	while (a < cs.length && set.has(cs[a] ?? "")) a++;
+	return cs.slice(a).join("");
+}
+
+/** str.rstrip(chars) */
+export function rstripChars(s: string, chars: string): string {
+	const set = new Set(chars);
+	const cs = [...s];
+	let b = cs.length;
+	while (b > 0 && set.has(cs[b - 1] ?? "")) b--;
+	return cs.slice(0, b).join("");
+}
+
+/** f"{x:.{precision}g}": the float's exact value rounded half to even to
+ * `precision` significant digits, trailing zeros dropped, in exponent form
+ * below 1e-4 and from 10**precision. */
+export function general(x: number, precision: number): string {
+	if (Number.isNaN(x)) return "nan";
+	if (!Number.isFinite(x)) return x > 0 ? "inf" : "-inf";
+	const p = precision === 0 ? 1 : precision;
+	const sign = x < 0 || Object.is(x, -0) ? "-" : "";
+	if (x === 0) return `${sign}0`;
+	const exact = fixed(Math.abs(x), 1074);
+	const point = exact.indexOf(".");
+	const all = exact.replace(".", "");
+	const first = all.search(/[1-9]/);
+	let n = BigInt(all.slice(first, first + p).padEnd(p, "0"));
+	const rest = all.slice(first + p);
+	const next = rest[0] ?? "0";
+	if (next > "5" || (next === "5" && (/[1-9]/.test(rest.slice(1)) || n % 2n === 1n))) n += 1n;
+	let exp = point - first - 1;
+	let digits = n.toString();
+	if (digits.length > p) {
+		digits = digits.slice(0, p);
+		exp += 1;
+	}
+	const trim = (whole: string, frac: string) => {
+		const f = frac.replace(/0+$/, "");
+		return f ? `${whole}.${f}` : whole;
+	};
+	if (exp >= -4 && exp < p) {
+		if (exp >= 0) return sign + trim(digits.slice(0, exp + 1), digits.slice(exp + 1));
+		return sign + trim("0", "0".repeat(-exp - 1) + digits);
+	}
+	return `${sign}${trim(digits.slice(0, 1), digits.slice(1))}e${exp < 0 ? "-" : "+"}${String(Math.abs(exp)).padStart(2, "0")}`;
+}
+
+/** What dict[key] raises for a missing key; its message is repr(key). */
+export class KeyError extends Error {
+	override name = "KeyError";
+}
+
+/** (?<!\w) as Python reads it. JavaScriptCore's lookbehind misses an astral
+ * character in a class that also holds BMP ones (`[${WORD}]` after 𝟓) but
+ * reads a negated property right, so the class is asked in three parts. */
+export const NOT_AFTER_WORD = "(?<![^\\P{L}])(?<![^\\P{N}])(?<!_)";

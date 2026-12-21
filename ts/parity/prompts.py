@@ -23,6 +23,9 @@ from pathlib import Path
 
 from caia import kommun
 from caia.agents import baslinje_bau, cove_qa, evidens, intake, kalkyl, rapport, uppfoljning
+from caia.agents import emap, evidens_split
+from caia import kallmarkering
+from caia.agents import kalkyl_extract
 from caia.mode import MODES
 
 OUT = Path(__file__).parent / "prompts.json"
@@ -64,7 +67,57 @@ RUNS = [
     (kalkyl, "run_kalkyl", {"data_context": DATA_CONTEXT}),
     (kalkyl, "run_kalkyl", {}),
     (rapport, "run_rapport", {}),
+    (emap, "run_emap", {}),
+    (kalkyl_extract, "run_kalkyl_extract", {}),
 ]
+
+TEXT.update({
+    "agents.kalkyl_extract._HEAD": kalkyl_extract._HEAD,
+    "agents.kalkyl_extract._FLOOR": kalkyl_extract._FLOOR,
+    "agents.kalkyl_extract._BASE": kalkyl_extract._BASE,
+    "agents.kalkyl_extract._FACTORS": kalkyl_extract._FACTORS,
+    "agents.kalkyl_extract._LIFETIME": kalkyl_extract._LIFETIME,
+    "agents.kalkyl_extract._TAIL": kalkyl_extract._TAIL,
+    "agents.kalkyl_extract.SYSTEM_PROMPT": kalkyl_extract.SYSTEM_PROMPT,
+    "agents.kalkyl_extract.SYSTEM_PROMPT_UPPFOLJNING": kalkyl_extract.SYSTEM_PROMPT_UPPFOLJNING,
+    "agents.kalkyl_extract.EXTRACT_TURN": kalkyl_extract.EXTRACT_TURN,
+    "kallmarkering.SAKNAS": kallmarkering.SAKNAS,
+    "kallmarkering.KONTROLL_FEL": kallmarkering.KONTROLL_FEL,
+    **{f"kallmarkering.JAMFORT.{k}": v for k, v in kallmarkering.JAMFORT.items()},
+})
+
+TEXT.update({
+    "agents.emap.SYSTEM_PROMPT": emap.SYSTEM_PROMPT,
+    "agents.evidens_split.MARK_SCOPE": evidens_split.MARK_SCOPE,
+    "agents.evidens_split.MARK_DRIVERS": evidens_split.MARK_DRIVERS,
+    "agents.evidens_split.MARK_CORRECTIONS": evidens_split.MARK_CORRECTIONS,
+    "agents.evidens_split.DRIVER_SECTION_HEADING": evidens_split.DRIVER_SECTION_HEADING,
+    "agents.evidens_split.SKIPPED_NOTE": evidens_split.SKIPPED_NOTE,
+})
+
+# The split evidens step's part and merge calls. The model's "x" is no part
+# and no merge, so each run raises EvidensSplitError once the call is made.
+SPLIT_DRIVERS = [evidens_split.Driver(1, "Bensin i lövblåsar"), evidens_split.Driver(3, "El </delsteg> laddning")]
+SPLIT_PARTS = [evidens_split.Part(d, f"Drivare {d.number}: {d.name}\n  Mekanism: x", "<localData> noter", "rå")
+               for d in SPLIT_DRIVERS]
+SPLIT_RUNS = [
+    ("run_part", (SPLIT_DRIVERS[1], SPLIT_DRIVERS)),
+    ("run_merge", (SPLIT_PARTS,)),
+]
+
+
+def split_sent(fn: str, args: tuple, kwargs: dict) -> str:
+    seen = []
+    original = evidens_split.complete
+    evidens_split.complete = lambda step, system, *a, **k: seen.append(system) or "x"
+    try:
+        getattr(evidens_split, fn)(HISTORY, *args, **kwargs)
+    except evidens_split.EvidensSplitError:
+        pass
+    finally:
+        evidens_split.complete = original
+    [system] = seen
+    return system
 
 
 def sha(s: str) -> str:
@@ -112,6 +165,11 @@ def main() -> None:
                 for mode in MODES:
                     key = f"agents.{module.__name__.rsplit('.', 1)[1]}.{fn}{data}.{slug}.{mode}"
                     hashes[key] = sha(sent(module, fn, {**kwargs, "mode": mode}))
+            for fn, args in SPLIT_RUNS:
+                for data, kwargs in ((".data", {"data_context": DATA_CONTEXT}), ("", {})):
+                    for mode in MODES:
+                        key = f"agents.evidens_split.{fn}{data}.{slug}.{mode}"
+                        hashes[key] = sha(split_sent(fn, args, {**kwargs, "mode": mode}))
     finally:
         kommun.set_active(previous)
     out = {"system": SYSTEM, "data_context": DATA_CONTEXT, "unknown_step": UNKNOWN_STEP,

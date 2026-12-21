@@ -1,0 +1,22 @@
+{
+ "functions": [
+  "_looks_like_evidens",
+  "drivers_from_history",
+  "_as_data",
+  "_driver_list",
+  "part_instruction",
+  "split_part",
+  "merge_instruction",
+  "assemble",
+  "assemble_with_skipped",
+  "_without_trailing_heading",
+  "_edit_shape",
+  "apply_field_edit",
+  "_is_block",
+  "_defuse_driver_lines",
+  "check_parts_cover"
+ ],
+ "with_kommun": [
+  "_context_system"
+ ]
+}

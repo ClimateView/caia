@@ -40,10 +40,10 @@ export type Turn = { role: string; content: string };
 /** The history as the model sees it on a gate re-run: the last turn, the
  * user's comment, put inside FRAME. A history that does not end in a user
  * turn is returned as it is; there is no comment to frame. */
-export function frameHistory<T extends Turn>(history: T[]): (T | Turn)[] {
+export function frameHistory<T extends Turn>(history: T[]): T[] {
 	const last = history[history.length - 1];
 	if (!last || last.role !== "user") return history;
-	return [...history.slice(0, -1), { role: "user", content: FRAME.split("{text}").join(last.content) }];
+	return [...history.slice(0, -1), { ...last, content: FRAME.split("{text}").join(last.content) }];
 }
 
 // A version is the whole analysis again, so it cannot be a small fraction of

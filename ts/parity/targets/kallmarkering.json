@@ -1,0 +1,25 @@
+{
+ "functions": [
+  "_unit_scale",
+  "_register_entry",
+  "_cell_range",
+  "_holds",
+  "_row_text",
+  "_is_zero",
+  "_is_one",
+  "_value",
+  "_num",
+  "_pct",
+  "_value_text",
+  "_cell",
+  "_bindning",
+  "summera",
+  "render"
+ ],
+ "with_kommun": [
+  "_library",
+  "granska",
+  "kallmarkering",
+  "kommundata_block"
+ ]
+}

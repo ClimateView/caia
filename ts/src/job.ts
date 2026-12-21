@@ -11,6 +11,7 @@ import type { Model, Turn } from "./api_client.ts";
 import { bundled } from "./kommun.ts";
 import { MODES, type Mode, modeOf } from "./mode.ts";
 import { BRIDGE, STEPS, withKallmarkering } from "./pipeline.ts";
+import * as steps from "./steps.ts";
 
 export type Step = (typeof STEPS)[number];
 
@@ -121,8 +122,72 @@ export async function runStep(state: JobState, host: Host): Promise<JobState> {
 	if (state.waiting) throw new JobError("Analysen väntar på ett svar och kör inget.");
 	const step = state.next;
 	if (step === null) throw new JobError("Analysen är klar.");
-	void host;
-	throw new JobError(`Steget ${step} är inte portat än.`);
+	const ctx = { model: host.model, kommun: bundled(state.kommun), history: state.history, mode: state.mode };
+	const outputs = (output: StepOutput) => ({ ...state.outputs, [step]: output });
+	const answered = (content: string): Turn[] => [...state.history, { role: "assistant", content }];
+
+	switch (step) {
+		case "intake": {
+			const r = await steps.intake(ctx);
+			return {
+				...state,
+				history: answered(r.message),
+				waiting: { step, for: r.status === "complete" ? "approval" : "answer" },
+				feedback: false,
+				outputs: outputs({ output: r.message, status: r.status, details: r.details }),
+			};
+		}
+		case "emap":
+		case "baslinje": {
+			const r = await (step === "emap" ? steps.emap : steps.baslinje)(ctx, state.feedback);
+			const waiting = { step, for: "approval" } as const;
+			if (!r.output.trim()) {
+				// A reply and no version: the version on screen still stands, and
+				// the comment comes back out of the history, as the page does.
+				const previous = state.outputs[step];
+				if (!previous) throw new JobError(`Steget ${step} svarade utan en version.`);
+				return {
+					...state,
+					history: state.history.slice(0, -1),
+					waiting,
+					feedback: false,
+					outputs: outputs({ ...previous, reply: r.reply ?? "" }),
+				};
+			}
+			return {
+				...state,
+				history: answered(r.output),
+				waiting,
+				feedback: false,
+				outputs: outputs({ output: r.output, ...(r.reply ? { reply: r.reply } : {}) }),
+			};
+		}
+		case "evidens": {
+			const r = await steps.evidens(ctx);
+			return {
+				...state,
+				history: answered(r.output),
+				waiting: { step, for: "approval" },
+				feedback: false,
+				outputs: outputs({ output: r.output, details: r.details }),
+			};
+		}
+		case "kalkyl":
+		case "qa": {
+			const r = step === "kalkyl" ? await steps.kalkyl(ctx) : { output: await steps.qa(ctx) };
+			return {
+				...state,
+				history: [...answered(r.output), { role: "user", content: BRIDGE[step] }],
+				next: STEPS[STEPS.indexOf(step) + 1] ?? null,
+				feedback: false,
+				outputs: outputs(r),
+			};
+		}
+		case "rapport": {
+			const output = await steps.rapport(ctx);
+			return { ...state, history: answered(output), next: null, feedback: false, outputs: outputs({ output }) };
+		}
+	}
 }
 
 /** A stored state, checked. Throws on anything this version did not write. */
