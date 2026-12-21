@@ -12,6 +12,7 @@
 	"scripts": {
 		"test": "bun test ts",
 		"typecheck": "tsc -p tsconfig.json",
+		"kommuner:bundle": "bun ts/scripts/bundle-kommuner.ts",
 		"parity:record": "cd next && PYTHONPATH=../ts/parity .venv/bin/python -m pytest -q -p record_calls"
 	},
 	"devDependencies": {

@@ -7,7 +7,7 @@ pytest plugin from next/:
 
     PYTHONPATH=../ts/parity .venv/bin/python -m pytest -q -p record_calls
 
-It writes ts/parity/cases/<module>.json. A function is listed in TARGETS once
+It writes ts/parity/cases/<module>.json. A function is listed in ts/parity/targets/ once
 its TypeScript copy exists.
 """
 from __future__ import annotations
@@ -22,15 +22,22 @@ import math
 import sys
 from pathlib import Path
 
-TARGETS = {
-    "caia.calc.units": [
-        "prefix", "a0_word", "ef0_parts", "mismatch", "a0_scale", "size_of",
-        "plain_mismatch", "conversion", "kronor_per_unit", "ef0_kronor",
-        "is_money", "numerator_mismatch",
-    ],
-    "caia.mode": ["mode_of"],
-    "caia.pipeline": ["with_kallmarkering"],
-}
+# One file per module in ts/parity/targets/, named like its cases file:
+# {"functions": [...], "with_kommun": [...]}. A function under with_kommun
+# reads the active municipality profile; the port takes the profile as its
+# first argument instead, so the recorder passes {"$kommun": slug} there, and
+# records only while a bundled profile is active.
+TARGET_DIR = Path(__file__).parent / "targets"
+
+
+def _targets() -> dict[str, tuple[list[str], set[str]]]:
+    out = {}
+    for path in sorted(TARGET_DIR.glob("*.json")):
+        spec = json.loads(path.read_text(encoding="utf-8"))
+        kommun = list(spec.get("with_kommun", []))
+        out["caia." + path.stem] = (list(spec.get("functions", [])) + kommun, set(kommun))
+    return out
+
 
 OUT = Path(__file__).parent / "cases"
 _cases: dict[str, dict[str, dict[str, dict]]] = {}
@@ -63,17 +70,31 @@ def plain(v):
     raise TypeError(f"cannot record a {type(v).__name__}")
 
 
-def _wrap(module: str, name: str, fn):
+def _bundled_slug() -> str | None:
+    from caia import kommun
+    try:
+        k = kommun.active()
+    except kommun.KommunProfilError:
+        return None
+    return k.slug if k.root.resolve().parent == kommun.BUNDLED_DIR.resolve() else None
+
+
+def _wrap(module: str, name: str, fn, with_kommun: bool = False):
     sig = inspect.signature(fn)
 
     @functools.wraps(fn)
     def recorded(*args, **kwargs):
         bound = sig.bind(*args, **kwargs)
         bound.apply_defaults()
+        slug = _bundled_slug() if with_kommun else None
+        if with_kommun and slug is None:
+            return fn(*args, **kwargs)
         try:
             given = plain(copy.deepcopy(list(bound.arguments.values())))
         except TypeError:
             return fn(*args, **kwargs)
+        if with_kommun:
+            given = [{"$kommun": slug}, *given]
         key = json.dumps(given, ensure_ascii=False, sort_keys=True)
         try:
             result = fn(*args, **kwargs)
@@ -97,11 +118,11 @@ def _wrap(module: str, name: str, fn):
 
 def pytest_configure(config):
     wrapped = {}
-    for module, names in TARGETS.items():
+    for module, (names, with_kommun) in _targets().items():
         mod = importlib.import_module(module)
         for name in names:
             fn = getattr(mod, name)
-            wrapped[id(fn)] = (fn, _wrap(module, name, fn))
+            wrapped[id(fn)] = (fn, _wrap(module, name, fn, name in with_kommun))
     # Modules that imported a function by name hold their own reference to it.
     for mod in list(sys.modules.values()):
         if not (getattr(mod, "__name__", "") or "").startswith("caia"):
