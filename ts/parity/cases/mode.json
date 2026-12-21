@@ -1,0 +1,48 @@
+{
+ "mode_of": [
+  {
+   "args": [
+    "potential"
+   ],
+   "result": "potential"
+  },
+  {
+   "args": [
+    "uppfoljning"
+   ],
+   "result": "uppfoljning"
+  },
+  {
+   "args": [
+    null
+   ],
+   "result": "potential"
+  },
+  {
+   "args": [
+    ""
+   ],
+   "result": "potential"
+  },
+  {
+   "args": [
+    "Uppföljning"
+   ],
+   "result": "uppfoljning"
+  },
+  {
+   "args": [
+    "uppfölning"
+   ],
+   "raises": "ValueError",
+   "message": "Okänt analysläge 'uppfölning'; ska vara 'potential' eller 'uppfoljning'."
+  },
+  {
+   "args": [
+    "efterhand"
+   ],
+   "raises": "ValueError",
+   "message": "Okänt analysläge 'efterhand'; ska vara 'potential' eller 'uppfoljning'."
+  }
+ ]
+}

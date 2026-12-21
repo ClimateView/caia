@@ -1,0 +1,29 @@
+{
+ "functions": [
+  "_is_separator",
+  "_is_read",
+  "lookup_source",
+  "_label_matches",
+  "_to_number",
+  "_thousands",
+  "datafil_name",
+  "_lookup_args",
+  "_plain_number",
+  "_display_number",
+  "_operand"
+ ],
+ "with_kommun": [
+  "load_parameter_library",
+  "parse_file_register",
+  "_provenance",
+  "parse_parameter_library",
+  "repair_label",
+  "load_emissions_data",
+  "load_energy_data",
+  "load_consumption_data",
+  "load_citizen_survey",
+  "get_data_context",
+  "_lookup_view",
+  "parameter_view"
+ ]
+}

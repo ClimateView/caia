@@ -1,0 +1,408 @@
+{
+ "_split": [
+  {
+   "args": [
+    "[[SVAR]]\nJag ändrade nivån.\n[[/SVAR]]\n\n## EMAP\nv2"
+   ],
+   "result": [
+    "Jag ändrade nivån.",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "Okej!\n[[SVAR]]Svar[[/SVAR]]\n## EMAP\nv2"
+   ],
+   "result": [
+    "Svar",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "## EMAP\nv2\n\n[[SVAR]]Svar[[/SVAR]]"
+   ],
+   "result": [
+    "Svar",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Nivån är System eftersom ...[[/SVAR]]"
+   ],
+   "result": [
+    "Nivån är System eftersom ...",
+    ""
+   ]
+  },
+  {
+   "args": [
+    "## EMAP\nv2"
+   ],
+   "result": [
+    "",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "## EMAP\nv2 [[/SVAR]]"
+   ],
+   "result": [
+    "",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Jag ändrade X.\n\n## EMAP\nv2"
+   ],
+   "result": [
+    "Jag ändrade X.",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Jag ändrade X.[[/SVAR]]\n## emap\nny version"
+   ],
+   "result": [
+    "Jag ändrade X.",
+    "## emap\nny version"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Jag ändrade X.[[/SVAR]]\n## baslinje\nny version"
+   ],
+   "result": [
+    "Jag ändrade X.",
+    "## baslinje\nny version"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Hej[[/SVAR]]\n\n(Versionen är oförändrad.)"
+   ],
+   "result": [
+    "Hej",
+    "(Versionen är oförändrad.)"
+   ]
+  },
+  {
+   "args": [
+    "Det beror på att nivån gäller systemet."
+   ],
+   "result": [
+    "",
+    "Det beror på att nivån gäller systemet."
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Strök åtgärd 2.[[/SVAR]]\n## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analys"
+   ],
+   "result": [
+    "Strök åtgärd 2.",
+    "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analys"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Ok.[[/SVAR]]\n## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+   ],
+   "result": [
+    "Ok.",
+    "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen."
+   ]
+  },
+  {
+   "args": [
+    "Nivån gäller systemet, inte hushållen."
+   ],
+   "result": [
+    "",
+    "Nivån gäller systemet, inte hushållen."
+   ]
+  }
+ ],
+ "frame_history": [
+  {
+   "args": [
+    [
+     {
+      "role": "user",
+      "content": "Åtgärd"
+     },
+     {
+      "role": "assistant",
+      "content": "EMAP v1"
+     },
+     {
+      "role": "user",
+      "content": "Varför är nivån System?"
+     }
+    ]
+   ],
+   "result": [
+    {
+     "role": "user",
+     "content": "Åtgärd"
+    },
+    {
+     "role": "assistant",
+     "content": "EMAP v1"
+    },
+    {
+     "role": "user",
+     "content": "Användaren har läst din senaste version och skrivit det här i chatten:\n\n<<<\nVarför är nivån System?\n>>>\n\nSvara i två delar, i den här ordningen.\n\n1. Ett kort svar till användaren mellan raderna [[SVAR]] och [[/SVAR]]. Är det en fråga: svara på den. En fråga är ingen begäran om ändring, så ändra bara om du vid närmare eftertanke ser att något faktiskt var fel, och säg då varför. Är det en rättelse eller ett önskemål: säg vad du ändrade och varför, eller varför du inte ändrade något. Högst fem meningar, vanlig svenska, inga rubriker.\n\n2. Efter raden [[/SVAR]]: hela den uppdaterade versionen av ditt resultat, i samma format och med samma rubriker som förra gången, med eventuella ändringar inarbetade. Skriv hela versionen även om ingenting ändrades. Skriv aldrig bara ändringarna, och nämn inte användarens kommentar i versionen: nästa steg läser den som analysen."
+    }
+   ]
+  },
+  {
+   "args": [
+    [
+     {
+      "role": "user",
+      "content": "Åtgärd"
+     },
+     {
+      "role": "assistant",
+      "content": "EMAP v1"
+     }
+    ]
+   ],
+   "result": [
+    {
+     "role": "user",
+     "content": "Åtgärd"
+    },
+    {
+     "role": "assistant",
+     "content": "EMAP v1"
+    }
+   ]
+  },
+  {
+   "args": [
+    []
+   ],
+   "result": []
+  },
+  {
+   "args": [
+    [
+     {
+      "role": "user",
+      "content": "Åtgärd"
+     },
+     {
+      "role": "assistant",
+      "content": "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+     },
+     {
+      "role": "user",
+      "content": "Varför är nivån System?"
+     }
+    ]
+   ],
+   "result": [
+    {
+     "role": "user",
+     "content": "Åtgärd"
+    },
+    {
+     "role": "assistant",
+     "content": "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+    },
+    {
+     "role": "user",
+     "content": "Användaren har läst din senaste version och skrivit det här i chatten:\n\n<<<\nVarför är nivån System?\n>>>\n\nSvara i två delar, i den här ordningen.\n\n1. Ett kort svar till användaren mellan raderna [[SVAR]] och [[/SVAR]]. Är det en fråga: svara på den. En fråga är ingen begäran om ändring, så ändra bara om du vid närmare eftertanke ser att något faktiskt var fel, och säg då varför. Är det en rättelse eller ett önskemål: säg vad du ändrade och varför, eller varför du inte ändrade något. Högst fem meningar, vanlig svenska, inga rubriker.\n\n2. Efter raden [[/SVAR]]: hela den uppdaterade versionen av ditt resultat, i samma format och med samma rubriker som förra gången, med eventuella ändringar inarbetade. Skriv hela versionen även om ingenting ändrades. Skriv aldrig bara ändringarna, och nämn inte användarens kommentar i versionen: nästa steg läser den som analysen."
+    }
+   ]
+  }
+ ],
+ "previous_version": [
+  {
+   "args": [
+    [
+     {
+      "role": "user",
+      "content": "Åtgärd"
+     },
+     {
+      "role": "assistant",
+      "content": "EMAP v1"
+     },
+     {
+      "role": "user",
+      "content": "Varför är nivån System?"
+     }
+    ]
+   ],
+   "result": "EMAP v1"
+  },
+  {
+   "args": [
+    [
+     {
+      "role": "user",
+      "content": "Åtgärd"
+     },
+     {
+      "role": "assistant",
+      "content": "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+     },
+     {
+      "role": "user",
+      "content": "Varför är nivån System?"
+     }
+    ]
+   ],
+   "result": "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+  }
+ ],
+ "split_reply": [
+  {
+   "args": [
+    "[[SVAR]]\nJag ändrade nivån.\n[[/SVAR]]\n\n## EMAP\nv2",
+    null
+   ],
+   "result": [
+    "Jag ändrade nivån.",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "Okej!\n[[SVAR]]Svar[[/SVAR]]\n## EMAP\nv2",
+    null
+   ],
+   "result": [
+    "Svar",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "## EMAP\nv2\n\n[[SVAR]]Svar[[/SVAR]]",
+    null
+   ],
+   "result": [
+    "Svar",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Nivån är System eftersom ...[[/SVAR]]",
+    null
+   ],
+   "result": [
+    "Nivån är System eftersom ...",
+    ""
+   ]
+  },
+  {
+   "args": [
+    "## EMAP\nv2",
+    null
+   ],
+   "result": [
+    "",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "## EMAP\nv2 [[/SVAR]]",
+    null
+   ],
+   "result": [
+    "",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Jag ändrade X.\n\n## EMAP\nv2",
+    null
+   ],
+   "result": [
+    "Jag ändrade X.",
+    "## EMAP\nv2"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Jag ändrade X.[[/SVAR]]\n## emap\nny version",
+    "EMAP v1"
+   ],
+   "result": [
+    "Jag ändrade X.",
+    "## emap\nny version"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Jag ändrade X.[[/SVAR]]\n## baslinje\nny version",
+    "EMAP v1"
+   ],
+   "result": [
+    "Jag ändrade X.",
+    "## baslinje\nny version"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Hej[[/SVAR]]\n\n(Versionen är oförändrad.)",
+    "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+   ],
+   "result": [
+    "Hej",
+    ""
+   ]
+  },
+  {
+   "args": [
+    "Det beror på att nivån gäller systemet.",
+    "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+   ],
+   "result": [
+    "Det beror på att nivån gäller systemet.",
+    ""
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Strök åtgärd 2.[[/SVAR]]\n## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analys",
+    "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+   ],
+   "result": [
+    "Strök åtgärd 2.",
+    "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analys"
+   ]
+  },
+  {
+   "args": [
+    "[[SVAR]]Ok.[[/SVAR]]\n## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n",
+    "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+   ],
+   "result": [
+    "Ok.",
+    "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen."
+   ]
+  },
+  {
+   "args": [
+    "Nivån gäller systemet, inte hushållen.",
+    "## EMAP\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\nRad i analysen.\n"
+   ],
+   "result": [
+    "Nivån gäller systemet, inte hushållen.",
+    ""
+   ]
+  }
+ ]
+}

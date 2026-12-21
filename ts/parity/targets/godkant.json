@@ -1,0 +1,25 @@
+{
+ "functions": [
+  "_factors",
+  "_decimal",
+  "numbers",
+  "approved",
+  "blocks",
+  "_plain",
+  "match_driver",
+  "_held",
+  "_near",
+  "_slot",
+  "_params",
+  "_is_year",
+  "_anchors",
+  "_variants",
+  "_recipe_table",
+  "_mixed",
+  "_floor_base",
+  "_recipe_anchors",
+  "_scen",
+  "omfang",
+  "granska"
+ ]
+}

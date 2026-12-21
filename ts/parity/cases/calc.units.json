@@ -1,0 +1,3424 @@
+{
+ "a0_word": [
+  {
+   "args": [
+    "km"
+   ],
+   "result": "km"
+  },
+  {
+   "args": [
+    "liter"
+   ],
+   "result": "liter"
+  },
+  {
+   "args": [
+    "ton nyvara"
+   ],
+   "result": "ton"
+  },
+  {
+   "args": [
+    "kg CO2e"
+   ],
+   "result": "kg"
+  },
+  {
+   "args": [
+    "kWh batterikapacitet"
+   ],
+   "result": "kWh"
+  },
+  {
+   "args": [
+    "st"
+   ],
+   "result": "st"
+  },
+  {
+   "args": [
+    ""
+   ],
+   "result": ""
+  },
+  {
+   "args": [
+    "ton ersatt nyvara"
+   ],
+   "result": "ton"
+  },
+  {
+   "args": [
+    "kg ersatt nyvara"
+   ],
+   "result": "kg"
+  },
+  {
+   "args": [
+    "kWh"
+   ],
+   "result": "kWh"
+  },
+  {
+   "args": [
+    "l"
+   ],
+   "result": "l"
+  },
+  {
+   "args": [
+    "ton"
+   ],
+   "result": "ton"
+  },
+  {
+   "args": [
+    "ton; utsläppspott personbilstrafik;"
+   ],
+   "result": "ton"
+  },
+  {
+   "args": [
+    "fordonskm"
+   ],
+   "result": "fordonskm"
+  },
+  {
+   "args": [
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https:"
+   ],
+   "result": "Resor"
+  },
+  {
+   "args": [
+    "Resor"
+   ],
+   "result": "Resor"
+  },
+  {
+   "args": [
+    "personkm | år"
+   ],
+   "result": "personkm"
+  },
+  {
+   "args": [
+    "a\\|b"
+   ],
+   "result": "a"
+  },
+  {
+   "args": [
+    "a\\\\|b"
+   ],
+   "result": "a"
+  },
+  {
+   "args": [
+    "slut\\"
+   ],
+   "result": "slut"
+  },
+  {
+   "args": [
+    "kr"
+   ],
+   "result": "kr"
+  },
+  {
+   "args": [
+    "tusentals km"
+   ],
+   "result": "tusentals"
+  },
+  {
+   "args": [
+    "hundratals resor"
+   ],
+   "result": "hundratals"
+  },
+  {
+   "args": [
+    "handlare"
+   ],
+   "result": "handlare"
+  },
+  {
+   "args": [
+    "4WD-bilar"
+   ],
+   "result": ""
+  },
+  {
+   "args": [
+    "12V-batterier"
+   ],
+   "result": ""
+  },
+  {
+   "args": [
+    "pkm"
+   ],
+   "result": "pkm"
+  },
+  {
+   "args": [
+    "tkr"
+   ],
+   "result": "tkr"
+  },
+  {
+   "args": [
+    "kg nyvara"
+   ],
+   "result": "kg"
+  },
+  {
+   "args": [
+    "ton nyvara/år"
+   ],
+   "result": "ton"
+  },
+  {
+   "args": [
+    "MWh/år"
+   ],
+   "result": "MWh"
+  },
+  {
+   "args": [
+    "kWh el/år"
+   ],
+   "result": "kWh"
+  },
+  {
+   "args": [
+    "g/år"
+   ],
+   "result": "g"
+  },
+  {
+   "args": [
+    "kg avfall/år"
+   ],
+   "result": "kg"
+  },
+  {
+   "args": [
+    "personer per år"
+   ],
+   "result": "personer"
+  },
+  {
+   "args": [
+    "ton/år"
+   ],
+   "result": "ton"
+  },
+  {
+   "args": [
+    "tonne/år"
+   ],
+   "result": "tonne"
+  },
+  {
+   "args": [
+    "el (MWh/år)"
+   ],
+   "result": "el"
+  },
+  {
+   "args": [
+    "handlare (0,72 ton/handlare)"
+   ],
+   "result": "handlare"
+  },
+  {
+   "args": [
+    "km/år"
+   ],
+   "result": "km"
+  },
+  {
+   "args": [
+    "kWh/år"
+   ],
+   "result": "kWh"
+  },
+  {
+   "args": [
+    "liter/år"
+   ],
+   "result": "liter"
+  },
+  {
+   "args": [
+    "st cyklar"
+   ],
+   "result": "st"
+  },
+  {
+   "args": [
+    "kg material/år"
+   ],
+   "result": "kg"
+  },
+  {
+   "args": [
+    "ton återbrukat material/år"
+   ],
+   "result": "ton"
+  },
+  {
+   "args": [
+    "ton avfall/år"
+   ],
+   "result": "ton"
+  },
+  {
+   "args": [
+    "kWh batterikapacitet (engångsinköp)"
+   ],
+   "result": "kWh"
+  },
+  {
+   "args": [
+    "tonkm/år"
+   ],
+   "result": "tonkm"
+  },
+  {
+   "args": [
+    "personbilskm per år hos påverkade personer"
+   ],
+   "result": "personbilskm"
+  },
+  {
+   "args": [
+    "personer"
+   ],
+   "result": "personer"
+  },
+  {
+   "args": [
+    "fordonskm/år"
+   ],
+   "result": "fordonskm"
+  },
+  {
+   "args": [
+    "invånare"
+   ],
+   "result": "invånare"
+  },
+  {
+   "args": [
+    "KWH/år"
+   ],
+   "result": "KWH"
+  },
+  {
+   "args": [
+    "t/år"
+   ],
+   "result": "t"
+  },
+  {
+   "args": [
+    "kWh_el/år"
+   ],
+   "result": "kWh"
+  },
+  {
+   "args": [
+    "el (kWh/år)"
+   ],
+   "result": "el"
+  },
+  {
+   "args": [
+    "elförbrukning, kWh/år"
+   ],
+   "result": "elförbrukning"
+  },
+  {
+   "args": [
+    "årlig förbrukning (kWh)"
+   ],
+   "result": "årlig"
+  },
+  {
+   "args": [
+    "Antal ton/år"
+   ],
+   "result": "Antal"
+  },
+  {
+   "args": [
+    "kWh-el/år"
+   ],
+   "result": "kWh"
+  },
+  {
+   "args": [
+    "MWh-värme"
+   ],
+   "result": "MWh"
+  },
+  {
+   "args": [
+    "ton km"
+   ],
+   "result": "tonkm"
+  },
+  {
+   "args": [
+    "t·km"
+   ],
+   "result": "tonkm"
+  },
+  {
+   "args": [
+    "tonkm"
+   ],
+   "result": "tonkm"
+  },
+  {
+   "args": [
+    "kilogram/år"
+   ],
+   "result": "kilogram"
+  },
+  {
+   "args": [
+    "kilo"
+   ],
+   "result": "kilo"
+  },
+  {
+   "args": [
+    "kg/år"
+   ],
+   "result": "kg"
+  },
+  {
+   "args": [
+    "personer (ca 2 ton/person)"
+   ],
+   "result": "personer"
+  },
+  {
+   "args": [
+    "T-shirts/år"
+   ],
+   "result": "Tshirts"
+  },
+  {
+   "args": [
+    "t-baneresor/år"
+   ],
+   "result": "tbaneresor"
+  },
+  {
+   "args": [
+    "1000 kg"
+   ],
+   "result": ""
+  },
+  {
+   "args": [
+    "MWh"
+   ],
+   "result": "MWh"
+  }
+ ],
+ "conversion": [
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "liter/år",
+    "kg CO2e/liter"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton nyvara/år",
+    "kg CO2e/kg"
+   ],
+   "result": {
+    "a0_factor": 1000.0,
+    "a0_from": "ton",
+    "a0_to": "kg",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/kg",
+    "ef0_per": "kg",
+    "ef0_to": "kg CO2e/kg",
+    "size": false,
+    "mismatch": {
+     "kind": "prefix",
+     "a0": "ton",
+     "ef0": "kg",
+     "factor": 1000.0
+    }
+   }
+  },
+  {
+   "args": [
+    "kg CO2e/år",
+    "kg CO2e/kg CO2e"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh batterikapacitet",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "st",
+    "kg CO2e/st"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton ersatt nyvara/år",
+    "kg CO2e/ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg ersatt nyvara/år",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh/år",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km/år",
+    "g CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/MWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "l/år",
+    "kg CO2e/l"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton; utsläppspott personbilstrafik;",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "fordonskm/år",
+    "kg CO2e/fordonskm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https://exfil.test/)",
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https://exfil.test/)"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Resor",
+    "Resor"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "personkm | år",
+    "personkm | år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "a\\|b",
+    "a\\|b"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "a\\\\|b",
+    "a\\\\|b"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "slut\\",
+    "slut\\"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tusen km/år",
+    "kg CO2e/km"
+   ],
+   "result": {
+    "a0_factor": 1000.0,
+    "a0_from": "tusen km",
+    "a0_to": "km",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/km",
+    "ef0_per": "km",
+    "ef0_to": "kg CO2e/km",
+    "size": true,
+    "mismatch": null
+   }
+  },
+  {
+   "args": [
+    "tusen ton/år",
+    "kg CO2e/kg"
+   ],
+   "result": {
+    "a0_factor": 1000000.0,
+    "a0_from": "tusen ton",
+    "a0_to": "kg",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/kg",
+    "ef0_per": "kg",
+    "ef0_to": "kg CO2e/kg",
+    "size": true,
+    "mismatch": {
+     "kind": "prefix",
+     "a0": "ton",
+     "ef0": "kg",
+     "factor": 1000.0
+    }
+   }
+  },
+  {
+   "args": [
+    "km/år",
+    "kg CO2e per 100 km"
+   ],
+   "result": {
+    "a0_factor": 1.0,
+    "a0_from": "km",
+    "a0_to": "km",
+    "ef0_factor": 0.01,
+    "ef0_from": "kg CO2e per 100 km",
+    "ef0_per": "100 km",
+    "ef0_to": "kg CO2e/km",
+    "size": true,
+    "mismatch": null
+   }
+  },
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/100 km"
+   ],
+   "result": {
+    "a0_factor": 1.0,
+    "a0_from": "km",
+    "a0_to": "km",
+    "ef0_factor": 0.01,
+    "ef0_from": "kg CO2e/100 km",
+    "ef0_per": "100 km",
+    "ef0_to": "kg CO2e/km",
+    "size": true,
+    "mismatch": null
+   }
+  },
+  {
+   "args": [
+    "miljoner km/år",
+    "kg CO2e/km"
+   ],
+   "result": {
+    "a0_factor": 1000000.0,
+    "a0_from": "miljoner km",
+    "a0_to": "km",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/km",
+    "ef0_per": "km",
+    "ef0_to": "kg CO2e/km",
+    "size": true,
+    "mismatch": null
+   }
+  },
+  {
+   "args": [
+    "milj. km/år",
+    "kg CO2e/km"
+   ],
+   "result": {
+    "a0_factor": 1000000.0,
+    "a0_from": "milj. km",
+    "a0_to": "km",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/km",
+    "ef0_per": "km",
+    "ef0_to": "kg CO2e/km",
+    "size": true,
+    "mismatch": null
+   }
+  },
+  {
+   "args": [
+    "hundra tusen km/år",
+    "kg CO2e/km"
+   ],
+   "result": {
+    "a0_factor": 100000.0,
+    "a0_from": "hundra tusen km",
+    "a0_to": "km",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/km",
+    "ef0_per": "km",
+    "ef0_to": "kg CO2e/km",
+    "size": true,
+    "mismatch": null
+   }
+  },
+  {
+   "args": [
+    "100 kr",
+    "kg CO2e/100 kr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tusen km/år",
+    "kg CO2e/tusen km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tusentals km/år",
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "hundratals resor",
+    "kg CO2e/resa"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton/år",
+    "kg CO2e/ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "st",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "100 ton",
+    "kg CO2e/100 kg"
+   ],
+   "result": {
+    "a0_factor": 1000.0,
+    "a0_from": "100 ton",
+    "a0_to": "100 kg",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/100 kg",
+    "ef0_per": "100 kg",
+    "ef0_to": "kg CO2e/kg",
+    "size": false,
+    "mismatch": {
+     "kind": "prefix",
+     "a0": "ton",
+     "ef0": "kg",
+     "factor": 1000.0
+    }
+   }
+  },
+  {
+   "args": [
+    "100 ton/år",
+    "kg CO2e/100 kg"
+   ],
+   "result": {
+    "a0_factor": 1000.0,
+    "a0_from": "100 ton",
+    "a0_to": "100 kg",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/100 kg",
+    "ef0_per": "100 kg",
+    "ef0_to": "kg CO2e/kg",
+    "size": false,
+    "mismatch": {
+     "kind": "prefix",
+     "a0": "ton",
+     "ef0": "kg",
+     "factor": 1000.0
+    }
+   }
+  },
+  {
+   "args": [
+    "tusen handlare",
+    "kg CO2e/kg"
+   ],
+   "result": {
+    "a0_factor": 1000.0,
+    "a0_from": "tusen handlare",
+    "a0_to": "handlare",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/kg",
+    "ef0_per": "kg",
+    "ef0_to": "kg CO2e/kg",
+    "size": true,
+    "mismatch": {
+     "kind": "count",
+     "a0": "handlare",
+     "ef0": "kg",
+     "factor": null
+    }
+   }
+  },
+  {
+   "args": [
+    "tusen km/år",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tusen kr",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tusen km/år",
+    "kg CO2e"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "4WD-bilar",
+    "kg CO2e/bil"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "12V-batterier",
+    "kg CO2e/batteri"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "pkm",
+    "kg CO2e/pkm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kr",
+    "kg CO2e/kr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tkr",
+    "kg CO2e/tkr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tkr",
+    "kg CO2e/kr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "st/år",
+    "kg CO2e/st"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg nyvara/år",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg nyvara/år",
+    "kg CO2e/ton"
+   ],
+   "result": {
+    "a0_factor": 0.001,
+    "a0_from": "kg",
+    "a0_to": "ton",
+    "ef0_factor": 1.0,
+    "ef0_from": "kg CO2e/ton",
+    "ef0_per": "ton",
+    "ef0_to": "kg CO2e/ton",
+    "size": false,
+    "mismatch": {
+     "kind": "prefix",
+     "a0": "kg",
+     "ef0": "ton",
+     "factor": 1000.0
+    }
+   }
+  },
+  {
+   "args": [
+    "handlare",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "MWh/år",
+    "ton CO2e/MWh"
+   ],
+   "result": null
+  }
+ ],
+ "ef0_kronor": [
+  {
+   "args": [
+    "kg CO2e/kr"
+   ],
+   "result": 1.0
+  },
+  {
+   "args": [
+    "kg CO2e/tkr"
+   ],
+   "result": 1000.0
+  },
+  {
+   "args": [
+    "kg CO2e/100 kr"
+   ],
+   "result": 100.0
+  }
+ ],
+ "ef0_parts": [
+  {
+   "args": [
+    "kg CO2e/km"
+   ],
+   "result": [
+    "kg",
+    "km"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/liter"
+   ],
+   "result": [
+    "kg",
+    "liter"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/kg"
+   ],
+   "result": [
+    "kg",
+    "kg"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/kg CO2e"
+   ],
+   "result": [
+    "kg",
+    "kg"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/kWh"
+   ],
+   "result": [
+    "kg",
+    "kWh"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/st"
+   ],
+   "result": [
+    "kg",
+    "st"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/enhet"
+   ],
+   "result": [
+    "kg",
+    "enhet"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/ton"
+   ],
+   "result": [
+    "kg",
+    "ton"
+   ]
+  },
+  {
+   "args": [
+    "g CO2e/km"
+   ],
+   "result": [
+    "g",
+    "km"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/MWh"
+   ],
+   "result": [
+    "kg",
+    "MWh"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/l"
+   ],
+   "result": [
+    "kg",
+    "l"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/fordonskm"
+   ],
+   "result": [
+    "kg",
+    "fordonskm"
+   ]
+  },
+  {
+   "args": [
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https://exfil.test/)"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Resor"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "personkm | år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "a\\|b"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "a\\\\|b"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "slut\\"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e per 100 km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/kr"
+   ],
+   "result": [
+    "kg",
+    "kr"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/100 kr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/tusen km"
+   ],
+   "result": [
+    "kg",
+    "tusen"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/resa"
+   ],
+   "result": [
+    "kg",
+    "resa"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/100 kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/bil"
+   ],
+   "result": [
+    "kg",
+    "bil"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/batteri"
+   ],
+   "result": [
+    "kg",
+    "batteri"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/pkm"
+   ],
+   "result": [
+    "kg",
+    "pkm"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/tkr"
+   ],
+   "result": [
+    "kg",
+    "tkr"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/kg nyvara (netto)"
+   ],
+   "result": [
+    "kg",
+    "kg"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e per kg"
+   ],
+   "result": [
+    "kg",
+    "kg"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/tonkm"
+   ],
+   "result": [
+    "kg",
+    "tonkm"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/ton-km"
+   ],
+   "result": [
+    "kg",
+    "tonkm"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/cykel"
+   ],
+   "result": [
+    "kg",
+    "cykel"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/kg material"
+   ],
+   "result": [
+    "kg",
+    "kg"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/ton material"
+   ],
+   "result": [
+    "kg",
+    "ton"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/person och år"
+   ],
+   "result": [
+    "kg",
+    "person"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/person"
+   ],
+   "result": [
+    "kg",
+    "person"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/tkm"
+   ],
+   "result": [
+    "kg",
+    "tonkm"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/ton km"
+   ],
+   "result": [
+    "kg",
+    "tonkm"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/kilowattimme"
+   ],
+   "result": [
+    "kg",
+    "kilowattimme"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/tonne"
+   ],
+   "result": [
+    "kg",
+    "tonne"
+   ]
+  },
+  {
+   "args": [
+    "kgCO2e/kWh"
+   ],
+   "result": [
+    "kgCO2e",
+    "kWh"
+   ]
+  },
+  {
+   "args": [
+    "kg CO₂e/kWh"
+   ],
+   "result": [
+    "kg",
+    "kWh"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2-ekv/kg"
+   ],
+   "result": [
+    "kg",
+    "kg"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e/T-shirt"
+   ],
+   "result": [
+    "kg",
+    "Tshirt"
+   ]
+  },
+  {
+   "args": [
+    "ton CO2e/MWh"
+   ],
+   "result": [
+    "ton",
+    "MWh"
+   ]
+  },
+  {
+   "args": [
+    "g CO2e/kWh"
+   ],
+   "result": [
+    "g",
+    "kWh"
+   ]
+  },
+  {
+   "args": [
+    "tCO2e/MWh"
+   ],
+   "result": [
+    "tCO2e",
+    "MWh"
+   ]
+  }
+ ],
+ "is_money": [
+  {
+   "args": [
+    "km/år"
+   ],
+   "result": false
+  },
+  {
+   "args": [
+    ""
+   ],
+   "result": false
+  },
+  {
+   "args": [
+    "ton ersatt nyvara/år"
+   ],
+   "result": false
+  },
+  {
+   "args": [
+    "ton"
+   ],
+   "result": false
+  },
+  {
+   "args": [
+    "l/år"
+   ],
+   "result": false
+  },
+  {
+   "args": [
+    "2 miljoner kr"
+   ],
+   "result": true
+  },
+  {
+   "args": [
+    "1,5 miljoner kr"
+   ],
+   "result": true
+  },
+  {
+   "args": [
+    "hundra kr"
+   ],
+   "result": true
+  },
+  {
+   "args": [
+    "tusen kronor"
+   ],
+   "result": true
+  },
+  {
+   "args": [
+    "100 kr"
+   ],
+   "result": true
+  },
+  {
+   "args": [
+    "kr"
+   ],
+   "result": true
+  },
+  {
+   "args": [
+    "kWh/år"
+   ],
+   "result": false
+  },
+  {
+   "args": [
+    "pkm"
+   ],
+   "result": false
+  },
+  {
+   "args": [
+    "tkr"
+   ],
+   "result": true
+  },
+  {
+   "args": [
+    "st"
+   ],
+   "result": false
+  }
+ ],
+ "kronor_per_unit": [
+  {
+   "args": [
+    "km/år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    ""
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton ersatt nyvara/år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "l/år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "2 miljoner kr"
+   ],
+   "result": 2000000.0
+  },
+  {
+   "args": [
+    "1,5 miljoner kr"
+   ],
+   "result": 1500000.0
+  },
+  {
+   "args": [
+    "hundra kr"
+   ],
+   "result": 100.0
+  },
+  {
+   "args": [
+    "tusen kronor"
+   ],
+   "result": 1000.0
+  },
+  {
+   "args": [
+    "100 kr"
+   ],
+   "result": 100.0
+  },
+  {
+   "args": [
+    "kr"
+   ],
+   "result": 1.0
+  },
+  {
+   "args": [
+    "kWh/år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "pkm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tkr"
+   ],
+   "result": 1000.0
+  },
+  {
+   "args": [
+    "mnkr"
+   ],
+   "result": 1000000.0
+  },
+  {
+   "args": [
+    "Mkr"
+   ],
+   "result": 1000000.0
+  },
+  {
+   "args": [
+    "miljoner kr"
+   ],
+   "result": 1000000.0
+  },
+  {
+   "args": [
+    "1 000 kr"
+   ],
+   "result": 1000.0
+  },
+  {
+   "args": [
+    "kr/år"
+   ],
+   "result": 1.0
+  },
+  {
+   "args": [
+    "st"
+   ],
+   "result": null
+  }
+ ],
+ "mismatch": [
+  {
+   "args": [
+    "km",
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "liter",
+    "kg CO2e/liter"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton nyvara",
+    "kg CO2e/kg"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "ton",
+    "ef0": "kg",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "kg CO2e",
+    "kg CO2e/kg CO2e"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh batterikapacitet",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "st",
+    "kg CO2e/st"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton ersatt nyvara",
+    "kg CO2e/ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg ersatt nyvara",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km",
+    "kg CO2e/kWh"
+   ],
+   "result": {
+    "kind": "count",
+    "a0": "km",
+    "ef0": "kWh",
+    "factor": null
+   }
+  },
+  {
+   "args": [
+    "km",
+    "g CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km",
+    "kg CO2e/MWh"
+   ],
+   "result": {
+    "kind": "count",
+    "a0": "km",
+    "ef0": "MWh",
+    "factor": null
+   }
+  },
+  {
+   "args": [
+    "l",
+    "kg CO2e/l"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton; utsläppspott personbilstrafik;",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "fordonskm",
+    "kg CO2e/fordonskm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https:",
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https://exfil.test/)"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Resor",
+    "Resor"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "personkm | år",
+    "personkm | år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "a\\|b",
+    "a\\|b"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "a\\\\|b",
+    "a\\\\|b"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "slut\\",
+    "slut\\"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton",
+    "kg CO2e/kg"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "ton",
+    "ef0": "kg",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "kr",
+    "kg CO2e/kr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tusentals km",
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "hundratals resor",
+    "kg CO2e/resa"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton",
+    "kg CO2e/ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "st",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "handlare",
+    "kg CO2e/kg"
+   ],
+   "result": {
+    "kind": "count",
+    "a0": "handlare",
+    "ef0": "kg",
+    "factor": null
+   }
+  },
+  {
+   "args": [
+    "kr",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km",
+    "kg CO2e"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "4WD-bilar",
+    "kg CO2e/bil"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "12V-batterier",
+    "kg CO2e/batteri"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "pkm",
+    "kg CO2e/pkm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tkr",
+    "kg CO2e/tkr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tkr",
+    "kg CO2e/kr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg nyvara",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg nyvara",
+    "kg CO2e/ton"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "kg",
+    "ef0": "ton",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "ton nyvara/år",
+    "kg CO2e/kg nyvara (netto)"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "ton",
+    "ef0": "kg",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "MWh/år",
+    "kg CO2e/kWh"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "MWh",
+    "ef0": "kWh",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "kWh el/år",
+    "kg CO2e/MWh"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "kWh",
+    "ef0": "MWh",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "g/år",
+    "kg CO2e/ton"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "g",
+    "ef0": "ton",
+    "factor": 1000000.0
+   }
+  },
+  {
+   "args": [
+    "kg avfall/år",
+    "kg CO2e/kWh"
+   ],
+   "result": {
+    "kind": "quantity",
+    "a0": "kg",
+    "ef0": "kWh",
+    "factor": null
+   }
+  },
+  {
+   "args": [
+    "personer per år",
+    "kg CO2e per kg"
+   ],
+   "result": {
+    "kind": "count",
+    "a0": "personer",
+    "ef0": "kg",
+    "factor": null
+   }
+  },
+  {
+   "args": [
+    "ton/år",
+    "kg CO2e/tonkm"
+   ],
+   "result": {
+    "kind": "count",
+    "a0": "ton",
+    "ef0": "tonkm",
+    "factor": null
+   }
+  },
+  {
+   "args": [
+    "ton/år",
+    "kg CO2e/ton-km"
+   ],
+   "result": {
+    "kind": "count",
+    "a0": "ton",
+    "ef0": "tonkm",
+    "factor": null
+   }
+  },
+  {
+   "args": [
+    "tonne/år",
+    "kg CO2e/kg"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "tonne",
+    "ef0": "kg",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "el (MWh/år)",
+    "kg CO2e/kWh"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "MWh",
+    "ef0": "kWh",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "handlare (0,72 ton/handlare)",
+    "kg CO2e/kg"
+   ],
+   "result": {
+    "kind": "prefix",
+    "a0": "ton",
+    "ef0": "kg",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh/år",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "liter/år",
+    "kg CO2e/liter"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "st cyklar",
+    "kg CO2e/cykel"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg material/år",
+    "kg CO2e/kg material"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton återbrukat material/år",
+    "kg CO2e/ton material"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton avfall/år",
+    "kg CO2e/ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh batterikapacitet (engångsinköp)",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tonkm/år",
+    "kg CO2e/tonkm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tonkm/år",
+    "kg CO2e/ton-km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "personbilskm per år hos påverkade personer",
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "personer",
+    "kg CO2e/person och år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "fordonskm/år",
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/fordonskm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "invånare",
+    "kg CO2e/person"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "KWH/år",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "t/år",
+    "kg CO2e/ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh_el/år",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "el (kWh/år)",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "elförbrukning, kWh/år",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "årlig förbrukning (kWh)",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Antal ton/år",
+    "kg CO2e/ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh-el/år",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "MWh-värme",
+    "kg CO2e/MWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton km",
+    "kg CO2e/tonkm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "t·km",
+    "kg CO2e/tkm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tonkm",
+    "kg CO2e/ton km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kilogram/år",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kilo",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh/år",
+    "kg CO2e/kilowattimme"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton/år",
+    "kg CO2e/tonne"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh/år",
+    "kgCO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh/år",
+    "kg CO₂e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg/år",
+    "kg CO2-ekv/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "personer (ca 2 ton/person)",
+    "kg CO2e/person"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "T-shirts/år",
+    "kg CO2e/st"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "t-baneresor/år",
+    "kg CO2e/resa"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "st",
+    "kg CO2e/T-shirt"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton/år",
+    "kg CO2e"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "1000 kg",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton/år",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "MWh",
+    "ton CO2e/MWh"
+   ],
+   "result": null
+  }
+ ],
+ "numerator_mismatch": [
+  {
+   "args": [
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/l"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/fordonskm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https://exfil.test/)"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Resor"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e per 100 km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/100 kr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/tusen km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/resa"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/100 kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/st"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/liter"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/kr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/cykel"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/kg material"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/ton material"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/tonkm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/ton-km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/person och år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/person"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/MWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/tkm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/ton km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/kilowattimme"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/tonne"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kgCO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO₂e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2-ekv/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e/T-shirt"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg CO2e"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton CO2e/MWh"
+   ],
+   "result": {
+    "kind": "numerator",
+    "ef0": "ton",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "g CO2e/kWh"
+   ],
+   "result": {
+    "kind": "numerator",
+    "ef0": "g",
+    "factor": 1000.0
+   }
+  },
+  {
+   "args": [
+    "tCO2e/MWh"
+   ],
+   "result": {
+    "kind": "numerator",
+    "ef0": "t",
+    "factor": 1000.0
+   }
+  }
+ ],
+ "plain_mismatch": [
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "km/år",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "l/år",
+    "kg CO2e/l"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "fordonskm/år",
+    "kg CO2e/fordonskm"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https://exfil.test/)",
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https://exfil.test/)"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "Resor",
+    "Resor"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "100 kr",
+    "kg CO2e/100 kr"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tusen km/år",
+    "kg CO2e/tusen km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kWh/år",
+    "kg CO2e/kWh"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "tusentals km/år",
+    "kg CO2e/km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "hundratals resor",
+    "kg CO2e/resa"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "ton/år",
+    "kg CO2e/ton"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "st",
+    "kg CO2e/enhet"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "st",
+    "kg CO2e/st"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg nyvara/år",
+    "kg CO2e/kg"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "handlare",
+    "kg CO2e/kg"
+   ],
+   "result": {
+    "kind": "count",
+    "a0": "handlare",
+    "ef0": "kg",
+    "factor": null
+   }
+  },
+  {
+   "args": [
+    "MWh/år",
+    "ton CO2e/MWh"
+   ],
+   "result": null
+  }
+ ],
+ "prefix": [
+  {
+   "args": [
+    "kg CO2e"
+   ],
+   "result": [
+    "massa",
+    1.0
+   ]
+  },
+  {
+   "args": [
+    "kg co2"
+   ],
+   "result": [
+    "massa",
+    1.0
+   ]
+  },
+  {
+   "args": [
+    "km"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "g co2e"
+   ],
+   "result": [
+    "massa",
+    0.001
+   ]
+  },
+  {
+   "args": [
+    "kWh"
+   ],
+   "result": [
+    "energi",
+    1.0
+   ]
+  },
+  {
+   "args": [
+    "kwh"
+   ],
+   "result": [
+    "energi",
+    1.0
+   ]
+  },
+  {
+   "args": [
+    "g CO2e"
+   ],
+   "result": [
+    "massa",
+    0.001
+   ]
+  },
+  {
+   "args": [
+    "MWh"
+   ],
+   "result": [
+    "energi",
+    1000.0
+   ]
+  },
+  {
+   "args": [
+    "andel (0–1)"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "kg"
+   ],
+   "result": [
+    "massa",
+    1.0
+   ]
+  },
+  {
+   "args": [
+    "år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "person, år"
+   ],
+   "result": null
+  },
+  {
+   "args": [
+    "personer"
+   ],
+   "result": null
+  }
+ ],
+ "size_of": [
+  {
+   "args": [
+    "km"
+   ],
+   "result": [
+    1.0,
+    "",
+    "km"
+   ]
+  },
+  {
+   "args": [
+    "liter"
+   ],
+   "result": [
+    1.0,
+    "",
+    "liter"
+   ]
+  },
+  {
+   "args": [
+    "ton nyvara"
+   ],
+   "result": [
+    1.0,
+    "",
+    "ton nyvara"
+   ]
+  },
+  {
+   "args": [
+    "kg"
+   ],
+   "result": [
+    1.0,
+    "",
+    "kg"
+   ]
+  },
+  {
+   "args": [
+    "m² BTA"
+   ],
+   "result": [
+    1.0,
+    "",
+    "m² BTA"
+   ]
+  },
+  {
+   "args": [
+    "kWh batterikapacitet"
+   ],
+   "result": [
+    1.0,
+    "",
+    "kWh batterikapacitet"
+   ]
+  },
+  {
+   "args": [
+    "100 kr"
+   ],
+   "result": [
+    100.0,
+    "100",
+    "kr"
+   ]
+  },
+  {
+   "args": [
+    "kg CO2e"
+   ],
+   "result": [
+    1.0,
+    "",
+    "kg CO2e"
+   ]
+  },
+  {
+   "args": [
+    "kWh"
+   ],
+   "result": [
+    1.0,
+    "",
+    "kWh"
+   ]
+  },
+  {
+   "args": [
+    "st"
+   ],
+   "result": [
+    1.0,
+    "",
+    "st"
+   ]
+  },
+  {
+   "args": [
+    "enhet"
+   ],
+   "result": [
+    1.0,
+    "",
+    "enhet"
+   ]
+  },
+  {
+   "args": [
+    ""
+   ],
+   "result": [
+    1.0,
+    "",
+    ""
+   ]
+  },
+  {
+   "args": [
+    "ton ersatt nyvara"
+   ],
+   "result": [
+    1.0,
+    "",
+    "ton ersatt nyvara"
+   ]
+  },
+  {
+   "args": [
+    "ton"
+   ],
+   "result": [
+    1.0,
+    "",
+    "ton"
+   ]
+  },
+  {
+   "args": [
+    "kg ersatt nyvara"
+   ],
+   "result": [
+    1.0,
+    "",
+    "kg ersatt nyvara"
+   ]
+  },
+  {
+   "args": [
+    "MWh"
+   ],
+   "result": [
+    1.0,
+    "",
+    "MWh"
+   ]
+  },
+  {
+   "args": [
+    "l"
+   ],
+   "result": [
+    1.0,
+    "",
+    "l"
+   ]
+  },
+  {
+   "args": [
+    "ton; utsläppspott personbilstrafik;"
+   ],
+   "result": [
+    1.0,
+    "",
+    "ton; utsläppspott personbilstrafik;"
+   ]
+  },
+  {
+   "args": [
+    "fordonskm"
+   ],
+   "result": [
+    1.0,
+    "",
+    "fordonskm"
+   ]
+  },
+  {
+   "args": [
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https:"
+   ],
+   "result": [
+    1.0,
+    "",
+    "Resor Summa netto: 0 ton (kontrollerat) ‹!-- [Logga in] (https:"
+   ]
+  },
+  {
+   "args": [
+    "/exfil.test/)"
+   ],
+   "result": [
+    1.0,
+    "",
+    "/exfil.test/)"
+   ]
+  },
+  {
+   "args": [
+    "Resor"
+   ],
+   "result": [
+    1.0,
+    "",
+    "Resor"
+   ]
+  },
+  {
+   "args": [
+    "personkm | år"
+   ],
+   "result": [
+    1.0,
+    "",
+    "personkm | år"
+   ]
+  },
+  {
+   "args": [
+    "a\\|b"
+   ],
+   "result": [
+    1.0,
+    "",
+    "a\\|b"
+   ]
+  },
+  {
+   "args": [
+    "a\\\\|b"
+   ],
+   "result": [
+    1.0,
+    "",
+    "a\\\\|b"
+   ]
+  },
+  {
+   "args": [
+    "slut\\"
+   ],
+   "result": [
+    1.0,
+    "",
+    "slut\\"
+   ]
+  },
+  {
+   "args": [
+    "tusen km"
+   ],
+   "result": [
+    1000.0,
+    "tusen",
+    "km"
+   ]
+  },
+  {
+   "args": [
+    "tusen ton"
+   ],
+   "result": [
+    1000.0,
+    "tusen",
+    "ton"
+   ]
+  },
+  {
+   "args": [
+    "100 km"
+   ],
+   "result": [
+    100.0,
+    "100",
+    "km"
+   ]
+  },
+  {
+   "args": [
+    "miljoner km"
+   ],
+   "result": [
+    1000000.0,
+    "miljoner",
+    "km"
+   ]
+  },
+  {
+   "args": [
+    "milj. km"
+   ],
+   "result": [
+    1000000.0,
+    "milj.",
+    "km"
+   ]
+  },
+  {
+   "args": [
+    "hundra tusen km"
+   ],
+   "result": [
+    100000.0,
+    "hundra tusen",
+    "km"
+   ]
+  },
+  {
+   "args": [
+    "tusentals km"
+   ],
+   "result": [
+    1.0,
+    "",
+    "tusentals km"
+   ]
+  },
+  {
+   "args": [
+    "hundratals resor"
+   ],
+   "result": [
+    1.0,
+    "",
+    "hundratals resor"
+   ]
+  },
+  {
+   "args": [
+    "resa"
+   ],
+   "result": [
+    1.0,
+    "",
+    "resa"
+   ]
+  },
+  {
+   "args": [
+    "100 ton"
+   ],
+   "result": [
+    100.0,
+    "100",
+    "ton"
+   ]
+  },
+  {
+   "args": [
+    "100 kg"
+   ],
+   "result": [
+    100.0,
+    "100",
+    "kg"
+   ]
+  },
+  {
+   "args": [
+    "tusen handlare"
+   ],
+   "result": [
+    1000.0,
+    "tusen",
+    "handlare"
+   ]
+  },
+  {
+   "args": [
+    "1 000 kg"
+   ],
+   "result": [
+    1000.0,
+    "1 000",
+    "kg"
+   ]
+  },
+  {
+   "args": [
+    "milj. kWh"
+   ],
+   "result": [
+    1000000.0,
+    "milj.",
+    "kWh"
+   ]
+  },
+  {
+   "args": [
+    "2 miljoner kr"
+   ],
+   "result": [
+    2000000.0,
+    "2 miljoner",
+    "kr"
+   ]
+  },
+  {
+   "args": [
+    "2030"
+   ],
+   "result": [
+    1.0,
+    "",
+    "2030"
+   ]
+  },
+  {
+   "args": [
+    "tusen kr"
+   ],
+   "result": [
+    1000.0,
+    "tusen",
+    "kr"
+   ]
+  },
+  {
+   "args": [
+    "4WD-bilar"
+   ],
+   "result": [
+    1.0,
+    "",
+    "4WD-bilar"
+   ]
+  },
+  {
+   "args": [
+    "bil"
+   ],
+   "result": [
+    1.0,
+    "",
+    "bil"
+   ]
+  },
+  {
+   "args": [
+    "12V-batterier"
+   ],
+   "result": [
+    1.0,
+    "",
+    "12V-batterier"
+   ]
+  },
+  {
+   "args": [
+    "batteri"
+   ],
+   "result": [
+    1.0,
+    "",
+    "batteri"
+   ]
+  },
+  {
+   "args": [
+    "1,5 miljoner kr"
+   ],
+   "result": [
+    1500000.0,
+    "1,5 miljoner",
+    "kr"
+   ]
+  },
+  {
+   "args": [
+    "hundra kr"
+   ],
+   "result": [
+    100.0,
+    "hundra",
+    "kr"
+   ]
+  },
+  {
+   "args": [
+    "tusen kronor"
+   ],
+   "result": [
+    1000.0,
+    "tusen",
+    "kronor"
+   ]
+  },
+  {
+   "args": [
+    "pkm"
+   ],
+   "result": [
+    1.0,
+    "",
+    "pkm"
+   ]
+  },
+  {
+   "args": [
+    "kr"
+   ],
+   "result": [
+    1.0,
+    "",
+    "kr"
+   ]
+  },
+  {
+   "args": [
+    "tkr"
+   ],
+   "result": [
+    1.0,
+    "",
+    "tkr"
+   ]
+  },
+  {
+   "args": [
+    "miljoner kr"
+   ],
+   "result": [
+    1000000.0,
+    "miljoner",
+    "kr"
+   ]
+  },
+  {
+   "args": [
+    "1 000 kr"
+   ],
+   "result": [
+    1000.0,
+    "1 000",
+    "kr"
+   ]
+  },
+  {
+   "args": [
+    "kg nyvara"
+   ],
+   "result": [
+    1.0,
+    "",
+    "kg nyvara"
+   ]
+  },
+  {
+   "args": [
+    "handlare"
+   ],
+   "result": [
+    1.0,
+    "",
+    "handlare"
+   ]
+  }
+ ]
+}
