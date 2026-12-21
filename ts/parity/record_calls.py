@@ -79,11 +79,25 @@ def _bundled_slug() -> str | None:
     return k.slug if k.root.resolve().parent == kommun.BUNDLED_DIR.resolve() else None
 
 
+# (module, attribute, wrapper) for every reference the recorder replaced.
+_installed: list[tuple[object, str, object]] = []
+
+
+def _patched() -> bool:
+    """Whether a test has patched a function the port copies. A call made
+    meanwhile may give the answer the patch made it give (a callee that
+    raises, so a warning goes missing), which is no answer the port must
+    give, so nothing is recorded until the patch is undone."""
+    return any(getattr(mod, attr, None) is not w for mod, attr, w in _installed)
+
+
 def _wrap(module: str, name: str, fn, with_kommun: bool = False):
     sig = inspect.signature(fn)
 
     @functools.wraps(fn)
     def recorded(*args, **kwargs):
+        if _patched():
+            return fn(*args, **kwargs)
         bound = sig.bind(*args, **kwargs)
         bound.apply_defaults()
         slug = _bundled_slug() if with_kommun else None
@@ -131,6 +145,7 @@ def pytest_configure(config):
             hit = wrapped.get(id(value))
             if hit and hit[0] is value:
                 setattr(mod, attr, hit[1])
+                _installed.append((mod, attr, hit[1]))
 
 
 def pytest_unconfigure(config):

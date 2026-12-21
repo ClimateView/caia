@@ -50,7 +50,7 @@ export type Kommun = {
 /** Fill the @@...@@ placeholders in an agent prompt. */
 export function render(kommun: Kommun, template: string): string {
 	let out = template;
-	for (const [token, field] of Object.entries(TOKENS)) out = out.replaceAll(token, kommun[field]);
+	for (const [token, field] of Object.entries(TOKENS)) out = out.replaceAll(token, () => kommun[field]);
 	const left = UNRENDERED.exec(out);
 	if (left) throw new KommunProfilError(`okänd platshållare ${left[0]} i en prompt`);
 	return out;

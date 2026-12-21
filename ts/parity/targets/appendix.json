@@ -1,0 +1,15 @@
+{
+ "functions": [
+  "kalkyl_output",
+  "appendix_for_report",
+  "_is_appendix_heading",
+  "strip_handwritten_appendix",
+  "activity_for_report",
+  "_title",
+  "_is_title",
+  "_is_section_start",
+  "_without_copy",
+  "with_activity",
+  "with_engine_appendix"
+ ]
+}

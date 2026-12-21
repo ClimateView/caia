@@ -1,0 +1,15 @@
+{
+ "functions": [
+  "plain",
+  "ursprung_of",
+  "kallor_of",
+  "pot_id_of",
+  "in_years",
+  "end_year_of",
+  "_end_year",
+  "kind_of",
+  "is_spend_post",
+  "spend_post_of",
+  "grants_of"
+ ]
+}
